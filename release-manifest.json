@@ -2,9 +2,9 @@
  "kind": "liam-public-release",
  "schemaVersion": 2,
  "productionEligible": true,
- "payloadId": "b7bd0d9615e4ee36c66d96971d0647a45e9902d46286f55703a43a98b2fcce3b",
- "sourceCommit": "66bba707c4aa072b70cd32c5d302696a557309b0",
- "createdAt": "2026-11-14T17:26:52.794Z",
+ "payloadId": "19d88a7138b916e4c0204c94d71e33dd7d3dea3fd36a4dee1c1798b5a119757c",
+ "sourceCommit": "320a9d0a86770df5500b511773301f1fabd0781f",
+ "createdAt": "2026-11-14T21:30:35.773Z",
  "files": [
   {
    "path": "api/host.json",
@@ -38,8 +38,8 @@
   },
   {
    "path": "public/agenda/index.html",
-   "size": 20524,
-   "sha256": "27dfb674da697921235f5951ef7e5f9656fbcb599632af4805f15a67272e1c97"
+   "size": 21559,
+   "sha256": "8bc5c8c64b1e1ec24b6b89d2d70d50c9a59dbe7b1e9665aaed0e621eb9c26f56"
   },
   {
    "path": "public/assets/beheer.js",
@@ -312,6 +312,136 @@
    "sha256": "7149c6d16175ead6fbeb62f9dc922a2304085cbbde42f048db75f01a58bc32b8"
   },
   {
+   "path": "public/assets/img/photo-17-1600.webp",
+   "size": 231804,
+   "sha256": "6bf3a5e71a7aa6075b15509ad7f63314822bed24d38a6c9bf99b3c8573adeb88"
+  },
+  {
+   "path": "public/assets/img/photo-17-640.webp",
+   "size": 40962,
+   "sha256": "d8ab9ca06e0237e66c417a4bbd6f164b5c15bd37d30de6111ed002fb54a865fe"
+  },
+  {
+   "path": "public/assets/img/photo-18-1600.webp",
+   "size": 92176,
+   "sha256": "5819c7371b0c12a79d68ad62e5537a836ce0e2a8655fb93ed33c3be237f647b5"
+  },
+  {
+   "path": "public/assets/img/photo-18-640.webp",
+   "size": 27886,
+   "sha256": "b2cc6ad78a89caaddd16fd7fb56102a71dba76a8b2adc608fb103efae47882b1"
+  },
+  {
+   "path": "public/assets/img/photo-19-1600.webp",
+   "size": 152498,
+   "sha256": "8a20b0abf40ab2b478fa985b81abfada36827e90c8c411e93cab497eec416302"
+  },
+  {
+   "path": "public/assets/img/photo-19-640.webp",
+   "size": 37014,
+   "sha256": "fcecbc591514f1825e88bf9b763d121e3d5f27f24c771b47571ba47c13dc4b47"
+  },
+  {
+   "path": "public/assets/img/photo-20-1600.webp",
+   "size": 248944,
+   "sha256": "6ca6a225ab70f2b62962357909c80dee2ce5816f47c0829831980e63b4858ad1"
+  },
+  {
+   "path": "public/assets/img/photo-20-640.webp",
+   "size": 52106,
+   "sha256": "36aad0620de7c4dc78ae97434e5c835c84e81c19afd8cd4992ef902a82ed128a"
+  },
+  {
+   "path": "public/assets/img/photo-21-1600.webp",
+   "size": 265514,
+   "sha256": "a78d7404a5b8897c4228c93b27341dbf4944771a1569ffb34b26ffe52f60f3eb"
+  },
+  {
+   "path": "public/assets/img/photo-21-640.webp",
+   "size": 59742,
+   "sha256": "8d183acc4ba8c2aa3d4c01354ffb0636859c2407ceda4e2c417d71d69e551310"
+  },
+  {
+   "path": "public/assets/img/photo-22-1600.webp",
+   "size": 193554,
+   "sha256": "5ea5efd073d8bb76733bf6bbcc532dfd3e8b433461bf3abc4257a1f17b415fd0"
+  },
+  {
+   "path": "public/assets/img/photo-22-640.webp",
+   "size": 41758,
+   "sha256": "f4b120ee1219840967827a94a709f2e92a014335cc97e726ff84d9ac7ad055ce"
+  },
+  {
+   "path": "public/assets/img/photo-23-1600.webp",
+   "size": 132354,
+   "sha256": "168c6b8de9ec517a2b4d562d8681b15eb1949151546afbb1daab20e844df3579"
+  },
+  {
+   "path": "public/assets/img/photo-23-640.webp",
+   "size": 36050,
+   "sha256": "32e0db22a11e7cce1ff13c97632c4edfde78b1f4c98b7527a9e273e6bedfdbe4"
+  },
+  {
+   "path": "public/assets/img/photo-24-1600.webp",
+   "size": 86904,
+   "sha256": "9c6ae8f9e9b80472f892336646c9482057e49e06fc921f454bd4139afb9d9595"
+  },
+  {
+   "path": "public/assets/img/photo-24-640.webp",
+   "size": 21466,
+   "sha256": "ad88cebb2d7b6af9c804fe315f2ece7f591f6e81682ad91d98364cd4669c07f7"
+  },
+  {
+   "path": "public/assets/img/photo-25-1600.webp",
+   "size": 116592,
+   "sha256": "53dbe1e1c91e6c7045c10a88333715f6245a76f631c62c21d39ea1c6f152be74"
+  },
+  {
+   "path": "public/assets/img/photo-25-640.webp",
+   "size": 27726,
+   "sha256": "7b04c7ecbf37042656fc5be2b519b4f47f2e0fd858e0c2c953ba9f11ba98bbaa"
+  },
+  {
+   "path": "public/assets/img/photo-26-1600.webp",
+   "size": 121110,
+   "sha256": "5c59e9657beb2f4ea3cbc56fba5f7ffabae71edb29b4fb15b4fecdf36aa638e0"
+  },
+  {
+   "path": "public/assets/img/photo-26-640.webp",
+   "size": 33472,
+   "sha256": "94516310cbea3f20786a3f5e9f4b3b8062f00ba098fda3a562560e2ab1d0a8f2"
+  },
+  {
+   "path": "public/assets/img/photo-27-1600.webp",
+   "size": 307380,
+   "sha256": "324c68f94133351f3cdf3c4c0d02a7175fc07e6c9c96e9856f965f07a64286ba"
+  },
+  {
+   "path": "public/assets/img/photo-27-640.webp",
+   "size": 67654,
+   "sha256": "a6d642656a73b6a06f36ecb9bd395957d56828867d59fb72bbf521bf1f406667"
+  },
+  {
+   "path": "public/assets/img/photo-28-1600.webp",
+   "size": 89738,
+   "sha256": "ab982570f89c585594b5b43f54c25d0c2e9e06b3d3427758c430a66d820adcd0"
+  },
+  {
+   "path": "public/assets/img/photo-28-640.webp",
+   "size": 26952,
+   "sha256": "293c03d23054560b6eca60d1e451a905186428809296cc1f2742c90cf9c28c70"
+  },
+  {
+   "path": "public/assets/img/photo-29-1600.webp",
+   "size": 131660,
+   "sha256": "c0200b0b69438b74045d931953868e4dfadb7c0e480ab460289d3f92aeaaf339"
+  },
+  {
+   "path": "public/assets/img/photo-29-640.webp",
+   "size": 29728,
+   "sha256": "2bb3cb2cdba2761107a2a65cffc86adb18d87c710d9787077f98c8f8dbc815c0"
+  },
+  {
    "path": "public/assets/img/portrait-wide-1000.webp",
    "size": 21666,
    "sha256": "c3026fe2153c3b49bb561928c7f9b0034c8a00216188f30bd95906d152453b76"
@@ -390,6 +520,16 @@
    "path": "public/assets/img/venue-koekkoek-800.webp",
    "size": 62532,
    "sha256": "a6b10f930c3d60a03b13e454d9dacbbb4253175663f9f073ae10b35de98f6d24"
+  },
+  {
+   "path": "public/assets/img/venue-musicamundi-own-400.webp",
+   "size": 19480,
+   "sha256": "4879d34d24d2d0c48878ee1f4af59b3d12341b1528e2e6f71c2830a8b42914c9"
+  },
+  {
+   "path": "public/assets/img/venue-musicamundi-own-800.webp",
+   "size": 63478,
+   "sha256": "3a2f21c7deec09a26a2c38574ba4c00aaea7ec9e8c0569207131272d5658aaad"
   },
   {
    "path": "public/assets/img/venue-musis-400.webp",
@@ -673,8 +813,8 @@
   },
   {
    "path": "public/en/concerts/index.html",
-   "size": 20570,
-   "sha256": "27ae957bb6ddf6550b14a9d8ec1009d642631e7dea088856a4d705723ab8ec06"
+   "size": 21607,
+   "sha256": "15c9629f29e37422234b1cae0496371a67d9b9083a26574d35d3247ad237dadb"
   },
   {
    "path": "public/en/contact/index.html",
@@ -683,8 +823,8 @@
   },
   {
    "path": "public/en/index.html",
-   "size": 15070,
-   "sha256": "6f0a8cf484bac4747772ab5f7d4161bc3856f2d828bb572e71a4904f7d6087a0"
+   "size": 14997,
+   "sha256": "c894031528271ba0ffcd3abb0c0955bc668997ac52f9fbe53b90ee8efebe4557"
   },
   {
    "path": "public/en/news/index.html",
@@ -693,8 +833,8 @@
   },
   {
    "path": "public/en/photos/index.html",
-   "size": 9715,
-   "sha256": "122e02423ed4cfad8a700cd40f13fefe90baf517bb31acbc9137b5bc918544cb"
+   "size": 14187,
+   "sha256": "da5e43ccea8d24920b21df00a2b33a9b0b3cfdc7125f28abc4422f4486f20993"
   },
   {
    "path": "public/en/privacy/index.html",
@@ -713,13 +853,13 @@
   },
   {
    "path": "public/fotos/index.html",
-   "size": 9702,
-   "sha256": "4f14f13edd8d56e3456db192f0ec567c9d9269be29b2b852a1ae5cf6e6bb8e77"
+   "size": 14239,
+   "sha256": "4b2640b7a238b33b734a9d9e34c219a63b4813b5976757a289c1e7310ba681fc"
   },
   {
    "path": "public/index.html",
-   "size": 14984,
-   "sha256": "b2384b1135d5b447d3c594222aa6eadd6ae1054c04df95187bcc68266758a056"
+   "size": 14912,
+   "sha256": "f5e318ec279baeb9d4eb7300a83e1cc059fac66037bd3591f868b618304308f3"
   },
   {
    "path": "public/nieuws/index.html",
