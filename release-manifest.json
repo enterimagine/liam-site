@@ -1,0 +1,710 @@
+{
+ "kind": "liam-public-release",
+ "schemaVersion": 1,
+ "productionEligible": true,
+ "payloadId": "d6c8bf1811bea915d04b4ce167433aad3c71a3c35a2a514758f43df589bb1076",
+ "sourceCommit": "2707ad4b91a72cf024337194af0ebc8cebb2e390",
+ "createdAt": "2026-11-14T14:06:02.112Z",
+ "files": [
+  {
+   "path": "404.html",
+   "size": 3678,
+   "sha256": "0f11f3dafd6b16c96030cbd4acd5e7635da75cf7d642cd112d4d4d0ee21a0961"
+  },
+  {
+   "path": "agenda/index.html",
+   "size": 20463,
+   "sha256": "4fdc4c711f378de46b6d279c25c286957cba63e4db275f137d839b0e1b362ea3"
+  },
+  {
+   "path": "assets/fonts/cormorant-garamond-latin-400-italic.woff2",
+   "size": 23660,
+   "sha256": "e48e58027030df56869b795ca6f19b7012158275f7ad7cde1900b4a0b68d02e2"
+  },
+  {
+   "path": "assets/fonts/cormorant-garamond-latin-400-normal.woff2",
+   "size": 22876,
+   "sha256": "8048ac209bec741e1c29cd0cfac5aac1c0c2ba8c3ddbd4a58fa9bd92ef5c63c2"
+  },
+  {
+   "path": "assets/fonts/cormorant-garamond-latin-500-normal.woff2",
+   "size": 23312,
+   "sha256": "8197bf53615ddc8c423f444c7f0eec63b7fa0ba093fcfbec60dfdd28429b0fc8"
+  },
+  {
+   "path": "assets/fonts/cormorant-garamond-latin-600-normal.woff2",
+   "size": 23396,
+   "sha256": "ae062b6d5ae308e7edf61b28b07b9984bbb6e961b1f34d9b2c2f4389c33f21ea"
+  },
+  {
+   "path": "assets/fonts/inter-latin-400-normal.woff2",
+   "size": 23664,
+   "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc"
+  },
+  {
+   "path": "assets/fonts/inter-latin-500-normal.woff2",
+   "size": 24272,
+   "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f"
+  },
+  {
+   "path": "assets/fonts/inter-latin-600-normal.woff2",
+   "size": 24452,
+   "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a"
+  },
+  {
+   "path": "assets/fonts/LICENSE-CormorantGaramond.txt",
+   "size": 4504,
+   "sha256": "732f37009943e7f4378cf37113c9bcc4716af002a8583511aa91ed5d37683e73"
+  },
+  {
+   "path": "assets/fonts/LICENSE-Inter.txt",
+   "size": 4477,
+   "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345"
+  },
+  {
+   "path": "assets/img/album-cover-1100.webp",
+   "size": 51844,
+   "sha256": "fbe7a76d0eb5f1dabb03a1df225c0cc0e3a61eba040360a11e9f4286188f2a83"
+  },
+  {
+   "path": "assets/img/album-cover-600.webp",
+   "size": 19778,
+   "sha256": "c7c7f40a1a30c23a47190c0eb4ae69dc892aff82294695b030673c0517e3a03e"
+  },
+  {
+   "path": "assets/img/bio-1200.webp",
+   "size": 64052,
+   "sha256": "aba89f1d2ed8e4a35178b9ca2b5c19e465142945ef33e8515becab359217c46b"
+  },
+  {
+   "path": "assets/img/bio-700.webp",
+   "size": 31112,
+   "sha256": "3210119e9c68394e42a181ef0e76e0ed5c01d0352004cf7b5617ba66cc5851b8"
+  },
+  {
+   "path": "assets/img/domselaer-logo-224.webp",
+   "size": 2226,
+   "sha256": "4da8da7f153000a9d831ab4d8b91bd647f7e9e8c0c04656e477b53a613b6a82f"
+  },
+  {
+   "path": "assets/img/hero-1200.webp",
+   "size": 24684,
+   "sha256": "414ab9d94055c7aa530537332a7119ce477750a10d68410df428c09fc576a1df"
+  },
+  {
+   "path": "assets/img/hero-2200.webp",
+   "size": 77710,
+   "sha256": "dcb5d54b959dd2ff29085e079f5496e91e0f9784bb69b6bce43d82d8e6c68ae8"
+  },
+  {
+   "path": "assets/img/news-11-maart-2026-711.webp",
+   "size": 124706,
+   "sha256": "5ecf3e39e34dbc757e7626538d19332ec09c3a4ede6f6257c5b5456fffc2507e"
+  },
+  {
+   "path": "assets/img/news-christina-2024-1600.webp",
+   "size": 194310,
+   "sha256": "6b78c7f28015c9e69062df1d7071ce168c559b91bdf44a87e7cc2498ead21dd8"
+  },
+  {
+   "path": "assets/img/news-christina-2024-800.webp",
+   "size": 62846,
+   "sha256": "1f4365effec9b08b76b45c13f38ec886195e8ac5bdda17607a433f79da19fe41"
+  },
+  {
+   "path": "assets/img/news-telegraaf-2026-1290.webp",
+   "size": 366800,
+   "sha256": "3bab8adcc58eaf0169be4786e8edadc865c3169894bd699593ede85d9b5a58a4"
+  },
+  {
+   "path": "assets/img/news-telegraaf-2026-700.webp",
+   "size": 172700,
+   "sha256": "4cdc79d7f06578defa986658c364ee47c7e20094aab7262add55cae55a464a44"
+  },
+  {
+   "path": "assets/img/photo-01-1600.webp",
+   "size": 65202,
+   "sha256": "de006c84aa1950733f59bfbdd510285b63206a13694a13ef0d7f2105481bc439"
+  },
+  {
+   "path": "assets/img/photo-01-640.webp",
+   "size": 16820,
+   "sha256": "ae8fa116e82304147bad328bb0f15d45ef6311c4da66ed66d2f771bb9b099908"
+  },
+  {
+   "path": "assets/img/photo-02-1600.webp",
+   "size": 90902,
+   "sha256": "abc80df7d9f0ad0a0ed770ba69f993cb2890add88579edca9181cb63c063c2c9"
+  },
+  {
+   "path": "assets/img/photo-02-640.webp",
+   "size": 21866,
+   "sha256": "4fe3f61dc099f90ed841036b01af6f1d4cda4b4762b0f679ca6c707ceb997748"
+  },
+  {
+   "path": "assets/img/photo-03-1600.webp",
+   "size": 44114,
+   "sha256": "3cd49ac69d352808445e339b464d56184a48735594b377da5362018ccaecc9be"
+  },
+  {
+   "path": "assets/img/photo-03-640.webp",
+   "size": 11334,
+   "sha256": "f73df8f84a951d18081530a905f39dea50a859232d3a9755780aa7398166c565"
+  },
+  {
+   "path": "assets/img/photo-04-1600.webp",
+   "size": 194310,
+   "sha256": "6b78c7f28015c9e69062df1d7071ce168c559b91bdf44a87e7cc2498ead21dd8"
+  },
+  {
+   "path": "assets/img/photo-04-640.webp",
+   "size": 43414,
+   "sha256": "4269c580c6f28d109fdacdd6deaf6d3e426a315aa976b5ca8761bd2687baf0d7"
+  },
+  {
+   "path": "assets/img/photo-05-1600.webp",
+   "size": 67830,
+   "sha256": "8648dcf46fd80b9d345249047ae10ef4d3fd5bff1c9fa90432012397b06708d2"
+  },
+  {
+   "path": "assets/img/photo-05-640.webp",
+   "size": 22566,
+   "sha256": "d30ba85310c10e29362abb3b270625acedb266bd80e23b84aad6733cf0bd74fc"
+  },
+  {
+   "path": "assets/img/photo-06-1600.webp",
+   "size": 151598,
+   "sha256": "a7c7aa55d3062d389dafc63e4df804dae018156c143c18b198ac2b681309c965"
+  },
+  {
+   "path": "assets/img/photo-06-640.webp",
+   "size": 39510,
+   "sha256": "6eedd0dc24b4a5085944bbe49ce9494ffc6db24a9a5d63a4a033801b0d209840"
+  },
+  {
+   "path": "assets/img/photo-07-1600.webp",
+   "size": 103920,
+   "sha256": "743cd3697be53678877f87d97d53c59f2c372244b00c0cb291521cb36569faf7"
+  },
+  {
+   "path": "assets/img/photo-07-640.webp",
+   "size": 30462,
+   "sha256": "b11fdd5d794a5535a974a91ee1a9a32b344de3819f55f361359ccee21bb945c1"
+  },
+  {
+   "path": "assets/img/photo-08-1600.webp",
+   "size": 60576,
+   "sha256": "d11636705b8cde94709f67aa2aea89e5552182898a364348b184116017d71555"
+  },
+  {
+   "path": "assets/img/photo-08-640.webp",
+   "size": 32792,
+   "sha256": "26e26c99c1fd370aa054cc4344052d51074d1fc0e4ac58900cefdf55122cb55d"
+  },
+  {
+   "path": "assets/img/photo-09-1600.webp",
+   "size": 66562,
+   "sha256": "cf4d69241fb4f9058d1305a522dac8496cad5e47fecf29a453aa98282274b96f"
+  },
+  {
+   "path": "assets/img/photo-09-640.webp",
+   "size": 16328,
+   "sha256": "0f8fb661d85795c392a1d48a0036aac90bdcdc1faf3b475a102098dee33235a6"
+  },
+  {
+   "path": "assets/img/photo-10-1600.webp",
+   "size": 54754,
+   "sha256": "2dac18e34947d34ec9ef925f256132724acb9f62293846440cd289ea4ada7a6d"
+  },
+  {
+   "path": "assets/img/photo-10-640.webp",
+   "size": 16632,
+   "sha256": "f3d4372a9826b22dd72167e2f53db7b5a73d580348d8429e6d5e461ddcc0a4bc"
+  },
+  {
+   "path": "assets/img/photo-11-1600.webp",
+   "size": 76352,
+   "sha256": "23599de84a6437dba1a8b02734ca853d2daec4a7678f0e738ba376e430986913"
+  },
+  {
+   "path": "assets/img/photo-11-640.webp",
+   "size": 19686,
+   "sha256": "372ddba5706efee5cf0d09a5f7e39d59bbbc606acec246b83a69c0ad5d82f70a"
+  },
+  {
+   "path": "assets/img/photo-12-1600.webp",
+   "size": 96092,
+   "sha256": "b35a9332a6f17d757b7ba28f0193d6dc18675b1edb145e684e690b048fe88780"
+  },
+  {
+   "path": "assets/img/photo-12-640.webp",
+   "size": 24926,
+   "sha256": "9155e4db4df06d6b4ecaff1d928645029a9a37fdc4ba5b090d48964642012f8c"
+  },
+  {
+   "path": "assets/img/photo-13-1600.webp",
+   "size": 71622,
+   "sha256": "754283f36914b9161bbd9a8e5105806c7a7b70fbb2109c2e05d59085fa9b309a"
+  },
+  {
+   "path": "assets/img/photo-13-640.webp",
+   "size": 18602,
+   "sha256": "6fc44318c03a9f1216a63d46fc87960821fde42228fa467446a37ed4a2507efd"
+  },
+  {
+   "path": "assets/img/photo-14-1600.webp",
+   "size": 79848,
+   "sha256": "b8f07d545b6d583d548265733772c3cd15fd1119daae3e3ce7b646a53a7e95ca"
+  },
+  {
+   "path": "assets/img/photo-14-640.webp",
+   "size": 21172,
+   "sha256": "48ab139c1822094ad263c1c4522cacdabaa4f300b5adade37f91a78b8694142a"
+  },
+  {
+   "path": "assets/img/photo-15-1600.webp",
+   "size": 87124,
+   "sha256": "a3bfdbf02868e7478bb1b017d5af2265199400b7bb5bd7540c153bab97390dfb"
+  },
+  {
+   "path": "assets/img/photo-15-640.webp",
+   "size": 22444,
+   "sha256": "c307d4529591acf2e571c663d86c3c1df0f62422713cfcd19774be1745d6b316"
+  },
+  {
+   "path": "assets/img/photo-16-1600.webp",
+   "size": 131924,
+   "sha256": "cd279394722f8c59668a748c67a66ce0f9868a2ab70bc61370218674bfebee62"
+  },
+  {
+   "path": "assets/img/photo-16-640.webp",
+   "size": 34794,
+   "sha256": "7149c6d16175ead6fbeb62f9dc922a2304085cbbde42f048db75f01a58bc32b8"
+  },
+  {
+   "path": "assets/img/portrait-wide-1000.webp",
+   "size": 21666,
+   "sha256": "c3026fe2153c3b49bb561928c7f9b0034c8a00216188f30bd95906d152453b76"
+  },
+  {
+   "path": "assets/img/portrait-wide-1800.webp",
+   "size": 53124,
+   "sha256": "1e77da7d4eaf40a8ad1ede4df1a6345165cd8648c9c9f2a0621cbc3de6cc7e57"
+  },
+  {
+   "path": "assets/img/venue-borghees-400.webp",
+   "size": 30562,
+   "sha256": "eea352d9cdb1ed52a3b4d74430770020e836aa4b7bf335243ee0bba6d47d1993"
+  },
+  {
+   "path": "assets/img/venue-borghees-800.webp",
+   "size": 120610,
+   "sha256": "38f6a3fe9095afd8c15c67182b82f1b4de3718675689423dcd48bb843d30dbb1"
+  },
+  {
+   "path": "assets/img/venue-concertgebouw-400.webp",
+   "size": 18910,
+   "sha256": "19ea7a86e2d8faa5dd9e060c8450b373928508f48838f11e5b64073cf7c2649d"
+  },
+  {
+   "path": "assets/img/venue-concertgebouw-800.webp",
+   "size": 67006,
+   "sha256": "421f358604cc3babd237ecffa10b1d863a39ecba52df74ea1cba846ecaadafb8"
+  },
+  {
+   "path": "assets/img/venue-concertgebouw-int-400.webp",
+   "size": 17694,
+   "sha256": "94ddf8c92bf2ca40ebbb56dfa737612cf7d4d212795f86c1dde6b0b5455876a9"
+  },
+  {
+   "path": "assets/img/venue-concertgebouw-int-800.webp",
+   "size": 53982,
+   "sha256": "53d1812a7e6ce96215cca614be0deb35a2772e07759fbe14b5ae68c4c447de0a"
+  },
+  {
+   "path": "assets/img/venue-concertgebouw-own-400.webp",
+   "size": 25428,
+   "sha256": "097cc37d71bd77f7d7d2bf0505743a2ce67a051961c10aed295970c9c92a8177"
+  },
+  {
+   "path": "assets/img/venue-concertgebouw-own-800.webp",
+   "size": 76302,
+   "sha256": "4eba2094b79978b7cd38c6209370cc5abb95f77b285be13d038eda846bf7335c"
+  },
+  {
+   "path": "assets/img/venue-huissen-400.webp",
+   "size": 27864,
+   "sha256": "1a69e8b42b57832cfb75f4181c03502a7adb5188b15547c2f536db545098fc7c"
+  },
+  {
+   "path": "assets/img/venue-huissen-800.webp",
+   "size": 130752,
+   "sha256": "ac487c6f2881f6c32584eb3039cf716091edbcb6db79a8c72d059540a45beb82"
+  },
+  {
+   "path": "assets/img/venue-huissen-int-400.webp",
+   "size": 12650,
+   "sha256": "eaa321a2a06bc1224f58bafef9ac605c0ddb205c9bd36cf0eed0b945848a2dad"
+  },
+  {
+   "path": "assets/img/venue-huissen-int-800.webp",
+   "size": 35318,
+   "sha256": "d5f439c1e475bc50d3666645e6c0c74afae6aaa7dc09b63b2d92b69a9b8d813a"
+  },
+  {
+   "path": "assets/img/venue-koekkoek-400.webp",
+   "size": 19356,
+   "sha256": "fde9d9bb44e5b8f4d3b57098c5eddaa904acff0c16f1b64a1324bf7fef77028d"
+  },
+  {
+   "path": "assets/img/venue-koekkoek-800.webp",
+   "size": 62532,
+   "sha256": "a6b10f930c3d60a03b13e454d9dacbbb4253175663f9f073ae10b35de98f6d24"
+  },
+  {
+   "path": "assets/img/venue-musis-400.webp",
+   "size": 19936,
+   "sha256": "addc38e251f9e2e277c23f48efa8be822e6e69a574d5f26623f2ec359b91b2ad"
+  },
+  {
+   "path": "assets/img/venue-musis-800.webp",
+   "size": 68604,
+   "sha256": "e91443103266a8e8f14879fd356fd85610b45124464031c43fc2699d22374677"
+  },
+  {
+   "path": "assets/img/venue-musis-int-400.webp",
+   "size": 32802,
+   "sha256": "e6e6926ca8a5baa7bf99bb4395d48e9758876d07983d5c27e0c93dddc0beffb6"
+  },
+  {
+   "path": "assets/img/venue-musis-int-800.webp",
+   "size": 113196,
+   "sha256": "ec2d89c7f0f94dbdc49a8434bbebd4809bdf4c09207da88ac9abc85a442d421c"
+  },
+  {
+   "path": "assets/img/venue-musis-own-400.webp",
+   "size": 19678,
+   "sha256": "10203d505042702ef875d78311eed67fed539621cc800ee224ba9deec3d1a6c4"
+  },
+  {
+   "path": "assets/img/venue-musis-own-800.webp",
+   "size": 57734,
+   "sha256": "b7ef31e954db162a756beedf1b8a2180d657ae2cb74f53badbdc606b586064a5"
+  },
+  {
+   "path": "assets/img/venue-noordgouwe-400.webp",
+   "size": 24914,
+   "sha256": "b8543d1b85de46923b08dd1e9705c10d77c890442e3d66f1449dae1d5048937e"
+  },
+  {
+   "path": "assets/img/venue-noordgouwe-800.webp",
+   "size": 110804,
+   "sha256": "acb2a3a42a184ffa5445a2ea757951caeaa129b5f7aee6daa24e0c9270e16091"
+  },
+  {
+   "path": "assets/img/venue-noordgouwe-int-400.webp",
+   "size": 12610,
+   "sha256": "5aa856876beb0984ec9f65c799332f91301df8d7477fa256551aebe9c5556b9d"
+  },
+  {
+   "path": "assets/img/venue-noordgouwe-int-800.webp",
+   "size": 42386,
+   "sha256": "8905d121008546f75e30d1a922680f8e8d5ab5f205b950684652caa197ee2a82"
+  },
+  {
+   "path": "assets/img/venue-oosterbeek-400.webp",
+   "size": 24986,
+   "sha256": "bb085055841a3036e16ebc3aa53da0fe119c2587a5a5126898c8a62406fb54ba"
+  },
+  {
+   "path": "assets/img/venue-oosterbeek-800.webp",
+   "size": 112632,
+   "sha256": "e1570172e910fdc98d3145bd5f165d0d0adf06ee068dc0aaed6965ef8e43c462"
+  },
+  {
+   "path": "assets/img/venue-oosterbeek-int-400.webp",
+   "size": 17528,
+   "sha256": "da4a1ae8aa3f1688b102b4e94e2732a31abb4516c9e187a8d0dc1a84b9b995ba"
+  },
+  {
+   "path": "assets/img/venue-oosterbeek-int-800.webp",
+   "size": 70146,
+   "sha256": "9d24e7192b4e30d173bf0cc8d5b7de653d7f27ca92469fca0fbfdf83c38b2f8b"
+  },
+  {
+   "path": "assets/img/venue-oosterpoort-400.webp",
+   "size": 17180,
+   "sha256": "c62b3401525c435baf790f81c427cb4a3c160b9f4ae7b9bc6215294b9dea1eef"
+  },
+  {
+   "path": "assets/img/venue-oosterpoort-800.webp",
+   "size": 47974,
+   "sha256": "8dbb0eeef403239dfa7f5f18046a534e589e585a1f77c19329f90b2478f8cf6d"
+  },
+  {
+   "path": "assets/img/venue-oosterpoort-int-400.webp",
+   "size": 16396,
+   "sha256": "d3a98d846eb36703e47cc13da0baa2ffb4ac7c3752b161f98cb805c82cd205c9"
+  },
+  {
+   "path": "assets/img/venue-oosterpoort-int-800.webp",
+   "size": 50506,
+   "sha256": "fa9a65073b95ae16504a412d14bf4ac2943d9babeaa33c9715c154ea504f980e"
+  },
+  {
+   "path": "assets/img/venue-oosterpoort-own-400.webp",
+   "size": 17504,
+   "sha256": "ed2ee07465b76042f56e7da03bfcb3504c22bf488c01da1c38aba420358f1dd8"
+  },
+  {
+   "path": "assets/img/venue-oosterpoort-own-800.webp",
+   "size": 23228,
+   "sha256": "923019d5b8f68a44115c967482131ad2ac506f9e2fae5669b3c55883eacf3522"
+  },
+  {
+   "path": "assets/img/venue-rumpt-400.webp",
+   "size": 20614,
+   "sha256": "3157042e5c6afad5f3284fe9c37268295ae3377f345aeb090b6959f8c19162ab"
+  },
+  {
+   "path": "assets/img/venue-rumpt-800.webp",
+   "size": 88986,
+   "sha256": "1e7018d508d648e2ad57c40b5d0c02d24986e2990afca3140cba6e53be1bdecd"
+  },
+  {
+   "path": "assets/img/venue-rumpt-int-400.webp",
+   "size": 18632,
+   "sha256": "fc902150425f4ab02a9d9c0e3ea73764e41f1528651a108269a44d1c3a91adb1"
+  },
+  {
+   "path": "assets/img/venue-rumpt-int-800.webp",
+   "size": 62908,
+   "sha256": "0e0545f11e115acf9e10270cba78e8216bd66433b9cdae343cf97b33189a32f9"
+  },
+  {
+   "path": "assets/img/venue-tilburg-400.webp",
+   "size": 22080,
+   "sha256": "a1e36969e4f3b385076992044ca8cb25dff5e0ba5277e4ae715b1064443a82bc"
+  },
+  {
+   "path": "assets/img/venue-tilburg-800.webp",
+   "size": 77352,
+   "sha256": "0ab5aea5cb4b8e7c719e5e5a0634b2ae04aa3c953740ebd7bdd17f1255bd9ddd"
+  },
+  {
+   "path": "assets/img/venue-wilhelminaoord-400.webp",
+   "size": 25370,
+   "sha256": "222380ff2f4255f18a886f40f2019000513fa854f7012fe21ce03cd0a909982f"
+  },
+  {
+   "path": "assets/img/venue-wilhelminaoord-800.webp",
+   "size": 110094,
+   "sha256": "7c8f611628e3649b9daa897d100ed92c3d7095bdf5801e530e0d7997fc8af5ca"
+  },
+  {
+   "path": "assets/img/venue-wilhelminaoord-int-400.webp",
+   "size": 16482,
+   "sha256": "1fd1dbe385be4676d87ef07972513c3a52733cc69cff7b286ed3d7538593f237"
+  },
+  {
+   "path": "assets/img/venue-wilhelminaoord-int-800.webp",
+   "size": 55410,
+   "sha256": "18ad583cd2245d1934c76ce2a3d501649be8db0546cdf6f8301da73b191c4ca5"
+  },
+  {
+   "path": "assets/img/venue-wilhelminaoord-own-400.webp",
+   "size": 18688,
+   "sha256": "a7d730cf0f1aed1514ac24c9ba67463b217b001e669491b28d97393c20940473"
+  },
+  {
+   "path": "assets/img/venue-wilhelminaoord-own-800.webp",
+   "size": 63454,
+   "sha256": "abe97d89a896eaae54d8961fcd76eee965493ca9eb75350b1ab12f55c352352f"
+  },
+  {
+   "path": "assets/img/video-3rj6SyaB1DI-480.webp",
+   "size": 17528,
+   "sha256": "836ba482f8f59816b9adfe60fca2758cdac6e84e031152783f9bd8393fa477fb"
+  },
+  {
+   "path": "assets/img/video-3rj6SyaB1DI-960.webp",
+   "size": 24984,
+   "sha256": "d0abeb982f0e1dfcd3552f01f5f9502130bab2c83e418f8e3c475a734421168f"
+  },
+  {
+   "path": "assets/img/video-65mjLJf3RRc-480.webp",
+   "size": 17060,
+   "sha256": "e3a7db32ec4f25a193eb734d6a3ae0d22258b82831406b7dc89a332f85bb9104"
+  },
+  {
+   "path": "assets/img/video-65mjLJf3RRc-960.webp",
+   "size": 42496,
+   "sha256": "c17d619df18504c49fd4cbffbeb01a49961ca3d2d4610bddea180b739e6f2b1b"
+  },
+  {
+   "path": "assets/img/video-aboRVJJKtmM-480.webp",
+   "size": 12670,
+   "sha256": "136c5ec33f1da6409f7a27538f3b06911bc85ca71acd6b18c55ea5dfd3b00d44"
+  },
+  {
+   "path": "assets/img/video-aboRVJJKtmM-960.webp",
+   "size": 32584,
+   "sha256": "b0fc546e8a18880ba3d045b196ae2713497bf93bf1051324d5aee99231955b61"
+  },
+  {
+   "path": "assets/img/video-IlyWM8pQPns-480.webp",
+   "size": 6216,
+   "sha256": "4f66bb5f1327df3a20c42cfb4db7e11a9ed3158a09a4860581e99be19e3df7d2"
+  },
+  {
+   "path": "assets/img/video-IlyWM8pQPns-960.webp",
+   "size": 15122,
+   "sha256": "0ef99db0dd7f218a20fad894299fff57d95b844f1bd9ca35d5551d705a8c3409"
+  },
+  {
+   "path": "assets/img/video-L6H8kcggyFI-480.webp",
+   "size": 5412,
+   "sha256": "49ce205912c5cc4d554940323ea02d0c5aba5309c618bea9494a98e8b5111063"
+  },
+  {
+   "path": "assets/img/video-L6H8kcggyFI-960.webp",
+   "size": 13024,
+   "sha256": "0dc9e17ab1b1a4aa4578720e4ce50b0f236293275472939c5086f28564330c25"
+  },
+  {
+   "path": "assets/img/video-rdjsdvGuNLo-480.webp",
+   "size": 11206,
+   "sha256": "8bb2203eddc00a7be5073242c8055a0378bd4f4f797b21c113a2bb752a293f5b"
+  },
+  {
+   "path": "assets/img/video-rdjsdvGuNLo-960.webp",
+   "size": 28124,
+   "sha256": "9f90e46c1ad48889abbb252432ad08ce64adad88333fb6565dbca038c36b39da"
+  },
+  {
+   "path": "assets/site.js",
+   "size": 4001,
+   "sha256": "22f22727d4ff1080c85e9bd7b7f0b85cd1dd59a8510c0c17688049dfa1e22571"
+  },
+  {
+   "path": "assets/social/facebook.webp",
+   "size": 1456,
+   "sha256": "5f25450d4eda4874bae41bd21c89b823243d30d16ba65986c58c434ed3c83157"
+  },
+  {
+   "path": "assets/social/instagram.webp",
+   "size": 5406,
+   "sha256": "1216e11898e54f4a445c9f97dd635a195f000664e99fa6134dcd82d405b79bae"
+  },
+  {
+   "path": "assets/social/spotify.webp",
+   "size": 2278,
+   "sha256": "6e7246803a3725a3d4ba66dc5155289844705a7e7aa683241d0e28b9a9ca6906"
+  },
+  {
+   "path": "assets/social/youtube.webp",
+   "size": 1394,
+   "sha256": "056347a6bcd27f5ee7d798f10b2efec69ca75a7dd87cdf5426967582b70d5767"
+  },
+  {
+   "path": "assets/styles.css",
+   "size": 17153,
+   "sha256": "1aed01a0957ec822040799842b38bd494b05e571cc73aa9284c5b720408943a3"
+  },
+  {
+   "path": "bio/index.html",
+   "size": 6939,
+   "sha256": "5f1af4cf1924f4cf70496d4cf0ff27d097e9f5e81c0ba97b0e164d0faf3f75f0"
+  },
+  {
+   "path": "cd/index.html",
+   "size": 7585,
+   "sha256": "345bd50b3a0157b4c8b20df133e86e81e9039b4e4e2c75779d82954a6ab46ce8"
+  },
+  {
+   "path": "contact/index.html",
+   "size": 4943,
+   "sha256": "f873d32fe32664d361981adb3cb064398f8a76153aad278437664349a963fe5e"
+  },
+  {
+   "path": "en/album/index.html",
+   "size": 7673,
+   "sha256": "273d6eb1fa3e6b66222a57048fa68bb83cd18152c7581cf14dca2cc119ff97ea"
+  },
+  {
+   "path": "en/biography/index.html",
+   "size": 7006,
+   "sha256": "91fc7b34811c4311dd0277272c0a3774974c0061c5e06353e1c105151550ad64"
+  },
+  {
+   "path": "en/concerts/index.html",
+   "size": 20510,
+   "sha256": "36b3d99021a2c6b45c2f95fba3147f9bdc8d83a1e092e05030b559d53eff7ff9"
+  },
+  {
+   "path": "en/contact/index.html",
+   "size": 5027,
+   "sha256": "ce874a22b71d35b44fa5bb512f515c7c0e63e4164d2854c3f19f936d574c25a4"
+  },
+  {
+   "path": "en/index.html",
+   "size": 15012,
+   "sha256": "72de35c6d782be17ebb36d7375faa73b9af8e42d7f24f983589b7b11fafb7137"
+  },
+  {
+   "path": "en/news/index.html",
+   "size": 5460,
+   "sha256": "08dfb61a176d02f3a95fa0051eecee4fd15a2051633eec30a2982c3e34767818"
+  },
+  {
+   "path": "en/photos/index.html",
+   "size": 9655,
+   "sha256": "46a080d184ffc4c6175703c03d6d20b95ac0f8e4c8920622001d8208c0134d75"
+  },
+  {
+   "path": "en/videos/index.html",
+   "size": 9782,
+   "sha256": "ef876195d4e32773302f4811415bad1148ca62f6543afd74e7db9fc7fd9063f3"
+  },
+  {
+   "path": "favicon.svg",
+   "size": 226,
+   "sha256": "a15aa3203eece4859e265e3ccf70b7c86f00fec679e7453441730ec6b44c19cb"
+  },
+  {
+   "path": "fotos/index.html",
+   "size": 9641,
+   "sha256": "c2bc67a951a397aa8cd0a3561bff1dde376325e429346735e04acb86afa67a6e"
+  },
+  {
+   "path": "index.html",
+   "size": 14921,
+   "sha256": "5cd8edd9c76a68f0bcac34a6f8c5fccdbdbb203240b22e08047414a0fa2509be"
+  },
+  {
+   "path": "nieuws/index.html",
+   "size": 5351,
+   "sha256": "aa3a31356923ff156d7c3836531f51c7c23bcbc576c6b6e9c22565b83f51428c"
+  },
+  {
+   "path": "robots.txt",
+   "size": 73,
+   "sha256": "314d12082c6912d565f379b126df8bf0e2c7eb5ad98a0dbdcd4cf87d0abb8095"
+  },
+  {
+   "path": "sitemap.xml",
+   "size": 1091,
+   "sha256": "e14f20f1f968992f9d183a5ee5649b0ead188c907b8f91ed0a3e4e8b39452fc3"
+  },
+  {
+   "path": "staticwebapp.config.json",
+   "size": 1530,
+   "sha256": "1175dac6f6f7783d65718508d40e5330989b80363195c1ebfc2b14abf9de739e"
+  },
+  {
+   "path": "video/index.html",
+   "size": 9738,
+   "sha256": "cf0b7ca66114141bc4328bc1a9eba37ffa051f2d188b30b104b1acd69590529a"
+  }
+ ]
+}

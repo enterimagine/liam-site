@@ -1,0 +1,31 @@
+{
+  "trailingSlash": "auto",
+  "responseOverrides": {
+    "404": { "rewrite": "/404.html", "statusCode": 404 }
+  },
+  "routes": [
+    { "route": "/staticwebapp.config.json", "statusCode": 404 },
+    { "route": "/.auth/*", "statusCode": 404 },
+    { "route": "/assets/fonts/*", "headers": { "Cache-Control": "public, max-age=31536000, immutable" } },
+    { "route": "/assets/img/*", "headers": { "Cache-Control": "public, max-age=2592000" } },
+    { "route": "/wp-admin*", "redirect": "/", "statusCode": 301 },
+    { "route": "/wp-content/*", "redirect": "/", "statusCode": 301 }
+  ],
+  "mimeTypes": {
+    ".webp": "image/webp",
+    ".woff2": "font/woff2",
+    ".svg": "image/svg+xml",
+    ".js": "text/javascript; charset=utf-8"
+  },
+  "globalHeaders": {
+    "X-Robots-Tag": "noindex, nofollow",
+    "Strict-Transport-Security": "max-age=300",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Frame-Options": "DENY",
+    "Cross-Origin-Opener-Policy": "same-origin",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+    "Cache-Control": "public, max-age=0, must-revalidate"
+  }
+}

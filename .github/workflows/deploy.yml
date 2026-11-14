@@ -1,0 +1,76 @@
+# liamnassereddine.com: deploy workflow for the PUBLIC publication repo (enterimagine/liam-site).
+# Source of truth: liam-site-web/publication/deploy.yml.
+# 1. verify — public/ must match release-manifest.json exactly.
+# 2. deploy — runs in the `production` environment: GitHub holds it until the owner approves this commit.
+#             The deployment token is an environment secret, released only after that approval.
+# 3. smoke  — the live production site must match the release byte-for-byte; contact block and headers checked.
+name: deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: production
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Verify public/ against the release manifest
+        run: node .github/verify-release.mjs
+  deploy:
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment:
+      name: production
+      url: ${{ steps.upload.outputs.url }}
+    outputs:
+      url: ${{ steps.upload.outputs.url }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Re-verify the approved commit before upload
+        run: node .github/verify-release.mjs
+      # Static Web Apps CLI with retries, same as the test pipeline (the upload action fails intermittently).
+      - name: Upload the approved files (no rebuild)
+        id: upload
+        env:
+          SWA_CLI_DEPLOYMENT_TOKEN: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          for attempt in 1 2 3; do
+            timeout 240 npx --yes @azure/static-web-apps-cli@2.0.10 deploy public --env production --no-use-keychain --verbose=log 2>&1 \
+              | sed 's/\x1b\[[0-9;]*m//g' | grep -v -i token > deploy.log || true
+            grep -q 'Project deployed to' deploy.log && break
+            echo "--- attempt $attempt log (token lines removed) ---"; grep -viE 'token|key' deploy.log | tail -60
+            [ "$attempt" = 3 ] || sleep 45
+          done
+          url=$(grep -oE 'https://[a-z0-9-]+\.[0-9]*\.?azurestaticapps\.net' deploy.log | head -1)
+          test -n "$url" || { echo "::error::$(tail -20 deploy.log | tr '\n' ' ' | cut -c1-1500)"; exit 1; }
+          [ -n "$SITE_URL" ] && url="$SITE_URL"
+          echo "::notice::Production site at $url"
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+  smoke:
+    needs: deploy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Live production site matches the approved release
+        env: { SITE_URL: '${{ needs.deploy.outputs.url }}' }
+        run: |
+          sleep 20
+          node .github/verify-release.mjs --live "$SITE_URL"
