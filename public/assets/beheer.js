@@ -1,7 +1,7 @@
 // Owner dashboard for the anonymous visit totals. Loaded only on /beheer/ (owner role required).
 (function () {
   'use strict';
-  var NAMES = { home: 'Home', bio: 'Bio', news: 'Nieuws', agenda: 'Agenda', album: 'CD', photos: "Foto's", videos: 'Video', contact: 'Contact', privacy: 'Privacy' };
+  var NAMES = { home: 'Home', bio: 'Bio', news: 'Nieuws', agenda: 'Agenda', album: 'CD', photos: "Foto's", videos: "Video's", contact: 'Contact', privacy: 'Privacy' };
   var DEV = { phone: 'Telefoon', tablet: 'Tablet', computer: 'Computer' };
   var out = document.getElementById('stats');
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };

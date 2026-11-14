@@ -2,9 +2,9 @@
  "kind": "liam-public-release",
  "schemaVersion": 2,
  "productionEligible": true,
- "payloadId": "760bcde52ee22c1b8909e5485b56fb0ca2b26d10f5794549e4f662a8be67cd10",
- "sourceCommit": "b3fdeb6c0310ae595057834a932c30397cff350a",
- "createdAt": "2026-11-14T17:03:58.978Z",
+ "payloadId": "b7bd0d9615e4ee36c66d96971d0647a45e9902d46286f55703a43a98b2fcce3b",
+ "sourceCommit": "66bba707c4aa072b70cd32c5d302696a557309b0",
+ "createdAt": "2026-11-14T17:26:52.794Z",
  "files": [
   {
    "path": "api/host.json",
@@ -33,18 +33,18 @@
   },
   {
    "path": "public/404.html",
-   "size": 3726,
-   "sha256": "dc6c64a1d97e7741f5dff4546cc54e1658956b780f735a5c8b636e9348940b44"
+   "size": 3730,
+   "sha256": "e48ca394df8fddac7aaca1f74cadd50da7c3ecd9e884a44a6be49ba97140666d"
   },
   {
    "path": "public/agenda/index.html",
-   "size": 20520,
-   "sha256": "3cac49408423675054da2992619c1c83acdd9211530bdbbff8a00caaf1e1fe7a"
+   "size": 20524,
+   "sha256": "27dfb674da697921235f5951ef7e5f9656fbcb599632af4805f15a67272e1c97"
   },
   {
    "path": "public/assets/beheer.js",
-   "size": 3994,
-   "sha256": "0130f02b4a588d2119bae39af093a0fffd23c02eb6abd3456208299b377437c8"
+   "size": 3996,
+   "sha256": "cbfb618cba817888f195f769aa8dcbff4dbd24b6d5025c724214be127de040e5"
   },
   {
    "path": "public/assets/fonts/cormorant-garamond-latin-400-italic.woff2",
@@ -648,18 +648,18 @@
   },
   {
    "path": "public/bio/index.html",
-   "size": 6993,
-   "sha256": "a8d04a84d2c07f0e725c93aa33d35f149373137ac37b09afe86eadc94986f7be"
+   "size": 6997,
+   "sha256": "8c514821c4660daa3a6e04b74ddbfbd223361c31922c3873579946af0834a3cd"
   },
   {
    "path": "public/cd/index.html",
-   "size": 7641,
-   "sha256": "378496ebc9689f0e06ad6e953d3b10bb1e627604ffe496986a5ad64bda312924"
+   "size": 7645,
+   "sha256": "73579570d8b48005708f193b276bd82a27a99e24a9f2a09c691983fc03a22990"
   },
   {
    "path": "public/contact/index.html",
-   "size": 5001,
-   "sha256": "292b3eee52b4ecdaac7fba61429aea18d68dea05f4b681d010a67ae4720d3c9a"
+   "size": 5005,
+   "sha256": "b3927fe2c0334792bdd815085f576fbea5adf5ed7b8e4e3b5e0dd8ea7aef7dfd"
   },
   {
    "path": "public/en/album/index.html",
@@ -713,23 +713,23 @@
   },
   {
    "path": "public/fotos/index.html",
-   "size": 9698,
-   "sha256": "543a3d8145c244e6022f2163391198af96d83ea2fdab72c07d0c92aff3e4ea51"
+   "size": 9702,
+   "sha256": "4f14f13edd8d56e3456db192f0ec567c9d9269be29b2b852a1ae5cf6e6bb8e77"
   },
   {
    "path": "public/index.html",
-   "size": 14976,
-   "sha256": "954e2781f47a3aef925143542e78f22a1e27fc63f92cb68fe5b9de421424ecef"
+   "size": 14984,
+   "sha256": "b2384b1135d5b447d3c594222aa6eadd6ae1054c04df95187bcc68266758a056"
   },
   {
    "path": "public/nieuws/index.html",
-   "size": 5406,
-   "sha256": "f76821ccbcec56b253875b0de366aff5a649f9a0ce2a9756689b6baab06a8fd3"
+   "size": 5410,
+   "sha256": "5fff960d13a24f008a714d9f33bce150d8fefe5a8a133846701231da7229fc81"
   },
   {
    "path": "public/privacy/index.html",
-   "size": 6617,
-   "sha256": "91ce2308b19f843f7d40c65cc475864c06e8f888eac4d260bbc7b40db72dd165"
+   "size": 6621,
+   "sha256": "186c04bd1675741d2ff2a2f5ed848cf58ff644debd1febd64381d5d34821f564"
   },
   {
    "path": "public/robots.txt",
@@ -748,8 +748,8 @@
   },
   {
    "path": "public/video/index.html",
-   "size": 9795,
-   "sha256": "b79644dc2a7a628ac5fc5dfda1d6b05f8ca0813ee41fb6695cb825d1099b6912"
+   "size": 9805,
+   "sha256": "e8d3e3a089df74131586bb7caefb622fe585a76c89c49d8f7964106816d48b87"
   }
  ]
 }
