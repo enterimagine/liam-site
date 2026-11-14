@@ -1,0 +1,10 @@
+{
+  "name": "liam-site-stats-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Anonymous visit totals for liamnassereddine.com (Azure Static Web Apps managed functions).",
+  "type": "module",
+  "main": "src/functions/*.js",
+  "engines": { "node": ">=22" },
+  "dependencies": { "@azure/functions": "4.17.0" }
+}

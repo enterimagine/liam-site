@@ -41,6 +41,9 @@ jobs:
         with: { node-version: '22' }
       - name: Re-verify the approved commit before upload
         run: node .github/verify-release.mjs
+      - name: Install the statistics API dependencies (not part of the manifest)
+        run: npm install --omit=dev --no-audit --no-fund
+        working-directory: api
       # Static Web Apps CLI with retries, same as the test pipeline (the upload action fails intermittently).
       - name: Upload the approved files (no rebuild)
         id: upload
@@ -49,7 +52,7 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
         run: |
           for attempt in 1 2 3; do
-            timeout 240 npx --yes @azure/static-web-apps-cli@2.0.10 deploy public --env production --no-use-keychain --verbose=log 2>&1 \
+            timeout 240 npx --yes @azure/static-web-apps-cli@2.0.10 deploy public --api-location api --api-language node --api-version 22 --env production --no-use-keychain --verbose=log 2>&1 \
               | sed 's/\x1b\[[0-9;]*m//g' | grep -v -i token > deploy.log || true
             grep -q 'Project deployed to' deploy.log && break
             echo "--- attempt $attempt log (token lines removed) ---"; grep -viE 'token|key' deploy.log | tail -60

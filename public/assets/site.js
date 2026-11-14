@@ -16,6 +16,30 @@
   var m = /[?&]page_id=(\d+)/.exec(location.search);
   if (m && OLD[m[1]] && location.pathname === '/') { location.replace(OLD[m[1]]); return; }
 
+  // Anonymous visit totals (same approach as enterimagine.com): no cookies, no storage, no identifiers.
+  // On open: page key, screen type and whether this page starts a visit (previous page not on this site).
+  // When hidden or closed: the seconds the page was visible. Nothing is sent with Do Not Track / Global Privacy Control.
+  (function countVisit() {
+    try {
+      var nav = navigator, page = document.body && document.body.getAttribute('data-stat');
+      if (!page || !nav.sendBeacon || nav.globalPrivacyControl || nav.doNotTrack === '1' || window.doNotTrack === '1') return;
+      var w = Math.min(screen.width || innerWidth, screen.height || innerHeight);
+      var device = w < 600 ? 'phone' : w < 1000 ? 'tablet' : 'computer';
+      var send = function (o) { try { nav.sendBeacon('/api/hit', new Blob([JSON.stringify(o)], { type: 'text/plain' })); } catch (e) { /* never breaks a page */ } };
+      var start = document.visibilityState === 'visible' ? Date.now() : 0;
+      var flush = function () { if (!start) return; var s = Math.round((Date.now() - start) / 1000); start = 0; if (s >= 1) send({ p: page, d: device, e: 'time', s: Math.min(s, 14400) }); };
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') flush(); else start = Date.now(); });
+      window.addEventListener('pagehide', flush);
+      var entry = 1;
+      try {
+        var n = performance.getEntriesByType('navigation')[0];
+        if (n && (n.type === 'reload' || n.type === 'back_forward')) entry = 0;
+        else if (document.referrer && new URL(document.referrer).origin === location.origin) entry = 0;
+      } catch (e) { /* keep entry = 1 */ }
+      setTimeout(function () { send({ p: page, d: device, e: 'open', v: entry }); }, 400);
+    } catch (e) { /* counting never breaks a page */ }
+  })();
+
   function ready(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
 
   ready(function () {

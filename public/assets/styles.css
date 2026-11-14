@@ -226,3 +226,20 @@ p{margin:0 0 1.1em;color:var(--muted)}
 .button.spotify .social-icon{height:22px}
 .mgmt-logo{display:inline-block;background:#fff;padding:10px;border-radius:4px;margin-bottom:22px}
 .mgmt-logo img{width:72px;height:72px;object-fit:contain}
+
+/* Owner dashboard (/beheer/) */
+.stats-range .button[aria-pressed="true"]{background:var(--gold);color:#120e0b}
+.stats-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:16px 0 32px}
+.stats-tiles div{border:1px solid var(--line);padding:18px}
+.stats-tiles b{display:block;font-family:var(--serif);font-size:2rem;color:var(--gold);font-weight:500}
+.stats-tiles span{font-size:.8rem;color:var(--muted)}
+.stats h2{font-size:1.4rem;margin:32px 0 12px}
+.stats-bars{display:flex;align-items:flex-end;gap:3px;height:130px;border-bottom:1px solid var(--line);overflow-x:auto}
+.stats-bar{flex:1 0 12px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+.stats-bar span{display:block;width:100%;background:var(--gold);opacity:.85}
+.stats-bar i{font-style:normal;font-size:.62rem;color:var(--muted);margin-top:4px}
+.stats-table{width:100%;border-collapse:collapse;font-size:.92rem}
+.stats-table th,.stats-table td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+.stats-table td,.stats-table thead th:not(:first-child){text-align:right}
+.prose h2{font-size:1.5rem;margin:28px 0 8px}
+.prose p{max-width:70ch}
