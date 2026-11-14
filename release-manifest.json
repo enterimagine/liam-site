@@ -2,9 +2,9 @@
  "kind": "liam-public-release",
  "schemaVersion": 2,
  "productionEligible": true,
- "payloadId": "19d88a7138b916e4c0204c94d71e33dd7d3dea3fd36a4dee1c1798b5a119757c",
- "sourceCommit": "320a9d0a86770df5500b511773301f1fabd0781f",
- "createdAt": "2026-11-14T21:30:35.773Z",
+ "payloadId": "53780a93c69ea14f6741102958b02e3bd2325dbcb18a22eccc913c7a396f893f",
+ "sourceCommit": "6a67717f13733e273d74a695b03e7a282d3a1013",
+ "createdAt": "2026-11-14T21:56:52.119Z",
  "files": [
   {
    "path": "api/host.json",
@@ -140,6 +140,16 @@
    "path": "public/assets/img/news-christina-2024-800.webp",
    "size": 62846,
    "sha256": "1f4365effec9b08b76b45c13f38ec886195e8ac5bdda17607a433f79da19fe41"
+  },
+  {
+   "path": "public/assets/img/news-parool-2026-2400.webp",
+   "size": 761476,
+   "sha256": "0b70077b4a39cb69abf25ed7cff0264cae9f76384c1095d533ddab5c0f16358d"
+  },
+  {
+   "path": "public/assets/img/news-parool-2026-800.webp",
+   "size": 134358,
+   "sha256": "a9e942ff0e78089c5d665bb6a3068b1ac92d410f1fb5ebf084374d32b058d67b"
   },
   {
    "path": "public/assets/img/news-telegraaf-2026-1290.webp",
@@ -788,8 +798,8 @@
   },
   {
    "path": "public/bio/index.html",
-   "size": 6997,
-   "sha256": "8c514821c4660daa3a6e04b74ddbfbd223361c31922c3873579946af0834a3cd"
+   "size": 6913,
+   "sha256": "31309dd013ecd28b6517a53c5026be0e20f30ee192639713cd9e310f2c199f6f"
   },
   {
    "path": "public/cd/index.html",
@@ -808,8 +818,8 @@
   },
   {
    "path": "public/en/biography/index.html",
-   "size": 7063,
-   "sha256": "fc3b8ca2c905ce1c9e26d09d15a33915e372d0f91c03e70c3e5c3cfd60caf8aa"
+   "size": 6983,
+   "sha256": "11fbbf6df80287cdcfb0608807441f0f15239316f31b2999bc1a5c9f3794a8f6"
   },
   {
    "path": "public/en/concerts/index.html",
@@ -828,8 +838,8 @@
   },
   {
    "path": "public/en/news/index.html",
-   "size": 5518,
-   "sha256": "5498c0ce2c7a79847562034fe48ba847579e4cd32c9e0053c5e38c34f6a64cd7"
+   "size": 5980,
+   "sha256": "22d3388782c17480e69d0bf15d5ed25986377c84a3322bc445e885daecb4baf0"
   },
   {
    "path": "public/en/photos/index.html",
@@ -863,8 +873,8 @@
   },
   {
    "path": "public/nieuws/index.html",
-   "size": 5410,
-   "sha256": "5fff960d13a24f008a714d9f33bce150d8fefe5a8a133846701231da7229fc81"
+   "size": 5872,
+   "sha256": "e1cda703ccc7c2614359cbd36a1c2785d58f3f9566d5241b67c5939aab952b2d"
   },
   {
    "path": "public/privacy/index.html",
