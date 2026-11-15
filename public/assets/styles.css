@@ -243,3 +243,7 @@ p{margin:0 0 1.1em;color:var(--muted)}
 .stats-table td,.stats-table thead th:not(:first-child){text-align:right}
 .prose h2{font-size:1.5rem;margin:28px 0 8px}
 .prose p{max-width:70ch}
+/* Photographer credits on fixed photos (Home, Bio) */
+.frame-credit{display:block;font-size:.72rem;color:var(--muted);padding:8px 12px;border-top:1px solid var(--line)}
+.hero-credit{position:absolute;right:14px;bottom:10px;z-index:1;font-size:.7rem;color:#e9dfd3cc;text-shadow:0 1px 3px #000}
+@media (max-width:860px){.hero-credit{bottom:auto;top:10px}}
