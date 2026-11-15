@@ -2,9 +2,9 @@
  "kind": "liam-public-release",
  "schemaVersion": 2,
  "productionEligible": true,
- "payloadId": "53780a93c69ea14f6741102958b02e3bd2325dbcb18a22eccc913c7a396f893f",
- "sourceCommit": "6a67717f13733e273d74a695b03e7a282d3a1013",
- "createdAt": "2026-11-14T21:56:52.119Z",
+ "payloadId": "cabf3e9997921ccb990739bbc9ad513109b4aca9e4d32a91dc4b723627658847",
+ "sourceCommit": "7f608fd768d9593a5d5f4e1f4a33c56cc8dc4f8e",
+ "createdAt": "2026-11-15T11:03:55.615Z",
  "files": [
   {
    "path": "api/host.json",
@@ -38,8 +38,8 @@
   },
   {
    "path": "public/agenda/index.html",
-   "size": 21559,
-   "sha256": "8bc5c8c64b1e1ec24b6b89d2d70d50c9a59dbe7b1e9665aaed0e621eb9c26f56"
+   "size": 22226,
+   "sha256": "c4c41d5ccfd68132580ea39a32d3bbb91a4895118699e89e1cd14079a4ff9897"
   },
   {
    "path": "public/assets/beheer.js",
@@ -502,6 +502,16 @@
    "sha256": "4eba2094b79978b7cd38c6209370cc5abb95f77b285be13d038eda846bf7335c"
   },
   {
+   "path": "public/assets/img/venue-hamont-own-400.webp",
+   "size": 5956,
+   "sha256": "02603f4b829b7b523407dcf791ad3e6c885a2fa2eb144bc2973ed96c3be3e02f"
+  },
+  {
+   "path": "public/assets/img/venue-hamont-own-800.webp",
+   "size": 13954,
+   "sha256": "579bf259606952b3eb6f5a5dafd5db01d13e0495d38f835b8a9010778b695735"
+  },
+  {
    "path": "public/assets/img/venue-huissen-400.webp",
    "size": 27864,
    "sha256": "1a69e8b42b57832cfb75f4181c03502a7adb5188b15547c2f536db545098fc7c"
@@ -823,8 +833,8 @@
   },
   {
    "path": "public/en/concerts/index.html",
-   "size": 21607,
-   "sha256": "15c9629f29e37422234b1cae0496371a67d9b9083a26574d35d3247ad237dadb"
+   "size": 22272,
+   "sha256": "ef0ae3a8fc51cfb48424ae0f9b1310ec10a5e5555890f481970593adaa27d5e5"
   },
   {
    "path": "public/en/contact/index.html",
@@ -833,8 +843,8 @@
   },
   {
    "path": "public/en/index.html",
-   "size": 14997,
-   "sha256": "c894031528271ba0ffcd3abb0c0955bc668997ac52f9fbe53b90ee8efebe4557"
+   "size": 14863,
+   "sha256": "d740eee7a869be715c32b055ca41081e74f0f25a55922f1da4a43b3da4cc0104"
   },
   {
    "path": "public/en/news/index.html",
@@ -868,8 +878,8 @@
   },
   {
    "path": "public/index.html",
-   "size": 14912,
-   "sha256": "f5e318ec279baeb9d4eb7300a83e1cc059fac66037bd3591f868b618304308f3"
+   "size": 14779,
+   "sha256": "fd5cf0cd6b1f30c0e3b1c814ce14cfa555dd978eb84ca64fac48c976139b8414"
   },
   {
    "path": "public/nieuws/index.html",
