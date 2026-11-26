@@ -84,7 +84,7 @@ p{margin:0 0 1.1em;color:var(--muted)}
 .concert .month{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .concert .venue{font-family:var(--serif);font-size:1.45rem;color:var(--text);line-height:1.25}
 .concert .meta{font-size:.88rem;color:var(--muted);margin:4px 0 0}
-.concert .tag{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border:1px solid #5d4c3a;padding:3px 8px;margin-left:8px;vertical-align:middle}
+.concert .tag{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border:1px solid #5d4c3a;padding:3px 8px;margin-left:8px;vertical-align:middle;display:inline-block;white-space:nowrap;line-height:1.4}
 .concert a.button{padding:9px 16px;font-size:.8rem}
 .concert.has-thumb{grid-template-columns:150px minmax(0,1fr) auto 96px}
 .thumb{width:96px;aspect-ratio:1;overflow:hidden;border:1px solid var(--line);background:var(--surface-2)}
