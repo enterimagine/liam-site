@@ -2,9 +2,9 @@
  "kind": "liam-public-release",
  "schemaVersion": 2,
  "productionEligible": true,
- "payloadId": "3e8d8b41bf7eb34ca497a12ed12f7c897783f024b7bdb4b1000204ea7bcb5af2",
- "sourceCommit": "9dfdb59f7cc9502d9d13af6111f5ff68ae8f49a2",
- "createdAt": "2026-11-26T09:39:48.486Z",
+ "payloadId": "068ec6e7d3927080991a40af8d99632768ca514f11ca9f8b53304880061489b4",
+ "sourceCommit": "acd2e6e9af551a16a74d7cda4db3199cdd8cc270",
+ "createdAt": "2026-11-26T11:39:35.863Z",
  "files": [
   {
    "path": "api/host.json",
@@ -38,8 +38,8 @@
   },
   {
    "path": "public/agenda/index.html",
-   "size": 20746,
-   "sha256": "936846c53e03ab009ae14885c63255b893903481759faf1e0187799f20b66bc9"
+   "size": 21454,
+   "sha256": "e5160c732c35d6dc58fe5f2979db5e5276bf74a6a37400a18a113946b3acf433"
   },
   {
    "path": "public/assets/beheer.js",
@@ -542,6 +542,16 @@
    "sha256": "a6b10f930c3d60a03b13e454d9dacbbb4253175663f9f073ae10b35de98f6d24"
   },
   {
+   "path": "public/assets/img/venue-leuven-own-400.webp",
+   "size": 4454,
+   "sha256": "f11ab341829232debaa9879bb3116b095c32be7e23c2b9ad79463a6f6e52ed23"
+  },
+  {
+   "path": "public/assets/img/venue-leuven-own-800.webp",
+   "size": 10448,
+   "sha256": "c456cb4c396a8b44e6d91ee8848d98fb541681f977da4eb9b241b50a7ab0092c"
+  },
+  {
    "path": "public/assets/img/venue-musicamundi-own-400.webp",
    "size": 19480,
    "sha256": "4879d34d24d2d0c48878ee1f4af59b3d12341b1528e2e6f71c2830a8b42914c9"
@@ -833,8 +843,8 @@
   },
   {
    "path": "public/en/concerts/index.html",
-   "size": 20798,
-   "sha256": "93dbfcb7bb7854d13edd70be37534c432449249d908361616081e40e6164c875"
+   "size": 21504,
+   "sha256": "efbb7ebb225efb10f753bad7633556fd73d98babad2b4274bdde9f13267136ce"
   },
   {
    "path": "public/en/contact/index.html",
@@ -843,8 +853,8 @@
   },
   {
    "path": "public/en/index.html",
-   "size": 15086,
-   "sha256": "cd86cfbc18092ae45a996de4105be68afde8e47e75bdbd0e28e7e12ec0088e37"
+   "size": 14985,
+   "sha256": "2f7e4bc85d4a7a31f9b988019b9c9f4de8785726346a55beb165c57a86890a88"
   },
   {
    "path": "public/en/news/index.html",
@@ -878,8 +888,8 @@
   },
   {
    "path": "public/index.html",
-   "size": 15001,
-   "sha256": "a1a0da036b21a6b65147d6835e5d1290e038d9e9804f2efbafa18a6e219dac56"
+   "size": 14902,
+   "sha256": "af009f9f53b4f952456f371d20a8e92c02a9e7a2aa6880a95d306b99936a4c96"
   },
   {
    "path": "public/nieuws/index.html",
