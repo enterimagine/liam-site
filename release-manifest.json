@@ -2,9 +2,9 @@
  "kind": "liam-public-release",
  "schemaVersion": 2,
  "productionEligible": true,
- "payloadId": "bc464e6e0803ea81086b5d841ced58852287bc7239dc2b697b040830b9518b33",
- "sourceCommit": "c5eb8fa10862837524fc04083f03923386c3db09",
- "createdAt": "2026-11-26T11:59:45.077Z",
+ "payloadId": "ddb8d5753b2e43fd1605d8a4d30f7f53410d5ac573e5b7ac5612d79c169c2cbe",
+ "sourceCommit": "696ed7a10e75b32dec7978a7558c964b3da08f46",
+ "createdAt": "2026-12-01T12:57:19.107Z",
  "files": [
   {
    "path": "api/host.json",
@@ -38,8 +38,8 @@
   },
   {
    "path": "public/agenda/index.html",
-   "size": 21454,
-   "sha256": "07481a6fd21fab9e0ba43d6200d6c9479cb0149506361dffa46a227c29e74760"
+   "size": 22185,
+   "sha256": "da6d2d7abe18d5bb6fd7f56d674b7de50229f761ccadc53116ba05dd009e12e2"
   },
   {
    "path": "public/assets/beheer.js",
@@ -692,6 +692,26 @@
    "sha256": "0ab5aea5cb4b8e7c719e5e5a0634b2ae04aa3c953740ebd7bdd17f1255bd9ddd"
   },
   {
+   "path": "public/assets/img/venue-utrecht-400.webp",
+   "size": 11538,
+   "sha256": "4eaa26ec388109250e2d383d6cf73f4abb8abc23be3641d21a9ed7d019055c7b"
+  },
+  {
+   "path": "public/assets/img/venue-utrecht-800.webp",
+   "size": 37102,
+   "sha256": "170665f755e2a71c5423d6d5e60d7cee5191d7f57ff225634df3eb1e2cbb03be"
+  },
+  {
+   "path": "public/assets/img/venue-utrecht-int-400.webp",
+   "size": 20862,
+   "sha256": "aced2d426a1db8dd19c1eb70603659e7d76bfdbaf1aa3c76e50bd36bad4b2598"
+  },
+  {
+   "path": "public/assets/img/venue-utrecht-int-800.webp",
+   "size": 92306,
+   "sha256": "d0927c7edd5618aa883d7e23aefe2db228f3792bbbc76d996706e6ea181ccae8"
+  },
+  {
    "path": "public/assets/img/venue-wilhelminaoord-400.webp",
    "size": 25370,
    "sha256": "222380ff2f4255f18a886f40f2019000513fa854f7012fe21ce03cd0a909982f"
@@ -843,8 +863,8 @@
   },
   {
    "path": "public/en/concerts/index.html",
-   "size": 21504,
-   "sha256": "c46d965c4e1604b07bd940b97f5ad0fc067807be6884a71c1450b74fff5b47a5"
+   "size": 22236,
+   "sha256": "b522dfe0fc30a92036bc5b88fb864ef77fcc96058c689a27dcf389ff999d527b"
   },
   {
    "path": "public/en/contact/index.html",
@@ -853,8 +873,8 @@
   },
   {
    "path": "public/en/index.html",
-   "size": 14985,
-   "sha256": "087780dbc7d4631c023bd98ab22c59d4b5e46378f5dc361f2e9684aa52cf877c"
+   "size": 15570,
+   "sha256": "0aeaaefe2ab669afcfd89c3c6607c9a8d0adfc663fe8d8b34f492e9dbe9e0341"
   },
   {
    "path": "public/en/news/index.html",
@@ -888,8 +908,8 @@
   },
   {
    "path": "public/index.html",
-   "size": 14902,
-   "sha256": "9c233d68b007b61918b8d1273a75ff55da9d4bd7547636542c6430e7025cb287"
+   "size": 15479,
+   "sha256": "4961462ee8b691fb803d914dfcff783b59258766bea7ec1ecf2cf3352883b1d9"
   },
   {
    "path": "public/nieuws/index.html",
