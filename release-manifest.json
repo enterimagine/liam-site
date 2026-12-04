@@ -2,9 +2,9 @@
  "kind": "liam-public-release",
  "schemaVersion": 2,
  "productionEligible": true,
- "payloadId": "eca6e48711b24c564ca22db96259224b49fb49151a2b2ff2d8315e334035f3c1",
- "sourceCommit": "c994f723ccd1c6effd7c6610123810ab92c975c0",
- "createdAt": "2026-12-04T11:22:04.902Z",
+ "payloadId": "6f268a3d3b4e1e35e573771ac9638d29b0fb2c102bbe8d95a692c6c772175162",
+ "sourceCommit": "07201ab0a61d5e8ec3df91ffe3b4394207ce8478",
+ "createdAt": "2026-12-04T11:52:02.056Z",
  "files": [
   {
    "path": "api/host.json",
@@ -743,13 +743,13 @@
   },
   {
    "path": "public/assets/img/video-3rj6SyaB1DI-480.webp",
-   "size": 17528,
-   "sha256": "836ba482f8f59816b9adfe60fca2758cdac6e84e031152783f9bd8393fa477fb"
+   "size": 15904,
+   "sha256": "42ecd633a6cf3e6ba768f2b2e873eb3c7bb5bb8968a3aafc609522fd0315bfac"
   },
   {
    "path": "public/assets/img/video-3rj6SyaB1DI-960.webp",
-   "size": 24984,
-   "sha256": "d0abeb982f0e1dfcd3552f01f5f9502130bab2c83e418f8e3c475a734421168f"
+   "size": 33854,
+   "sha256": "e085a3ea05aae57be22e2211179e6bcb29589f1da34286f0050fa349d3adc790"
   },
   {
    "path": "public/assets/img/video-65mjLJf3RRc-480.webp",
@@ -773,33 +773,33 @@
   },
   {
    "path": "public/assets/img/video-IlyWM8pQPns-480.webp",
-   "size": 6216,
-   "sha256": "4f66bb5f1327df3a20c42cfb4db7e11a9ed3158a09a4860581e99be19e3df7d2"
+   "size": 15850,
+   "sha256": "2a64ca48ff8de50fb69411c2b52373a4fa989c0da2190d5a49c59d6b7b3344fd"
   },
   {
    "path": "public/assets/img/video-IlyWM8pQPns-960.webp",
-   "size": 15122,
-   "sha256": "0ef99db0dd7f218a20fad894299fff57d95b844f1bd9ca35d5551d705a8c3409"
+   "size": 35588,
+   "sha256": "c1e5f7d313dcba3a8cbf8e4aa3ff34f1b64169f23c16543513f74fae7835f92b"
   },
   {
    "path": "public/assets/img/video-L6H8kcggyFI-480.webp",
-   "size": 5412,
-   "sha256": "49ce205912c5cc4d554940323ea02d0c5aba5309c618bea9494a98e8b5111063"
+   "size": 9632,
+   "sha256": "f98c0c240831cf4970b114b408eea592fbd6f6a48f97b6aacf31d70872c8dc2b"
   },
   {
    "path": "public/assets/img/video-L6H8kcggyFI-960.webp",
-   "size": 13024,
-   "sha256": "0dc9e17ab1b1a4aa4578720e4ce50b0f236293275472939c5086f28564330c25"
+   "size": 20290,
+   "sha256": "40d146aba89e6bb48d043761f7ba2aa77595410b8ec8787cb94521f68511691e"
   },
   {
    "path": "public/assets/img/video-rdjsdvGuNLo-480.webp",
-   "size": 11206,
-   "sha256": "8bb2203eddc00a7be5073242c8055a0378bd4f4f797b21c113a2bb752a293f5b"
+   "size": 4752,
+   "sha256": "08fa3e6dd559eefef0181c536cfcf1fe4f0cf11963eb7ef1b99ec32c67e56582"
   },
   {
    "path": "public/assets/img/video-rdjsdvGuNLo-960.webp",
-   "size": 28124,
-   "sha256": "9f90e46c1ad48889abbb252432ad08ce64adad88333fb6565dbca038c36b39da"
+   "size": 11052,
+   "sha256": "c76b2adec5abf90e117f4d15c5ae14077415906500a74cc7e2b545cd8d0aec07"
   },
   {
    "path": "public/assets/site.js",
