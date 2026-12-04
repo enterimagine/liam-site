@@ -2,9 +2,9 @@
  "kind": "liam-public-release",
  "schemaVersion": 2,
  "productionEligible": true,
- "payloadId": "ddb8d5753b2e43fd1605d8a4d30f7f53410d5ac573e5b7ac5612d79c169c2cbe",
- "sourceCommit": "696ed7a10e75b32dec7978a7558c964b3da08f46",
- "createdAt": "2026-12-01T12:57:19.107Z",
+ "payloadId": "eca6e48711b24c564ca22db96259224b49fb49151a2b2ff2d8315e334035f3c1",
+ "sourceCommit": "c994f723ccd1c6effd7c6610123810ab92c975c0",
+ "createdAt": "2026-12-04T11:22:04.902Z",
  "files": [
   {
    "path": "api/host.json",
@@ -839,7 +839,7 @@
   {
    "path": "public/bio/index.html",
    "size": 6961,
-   "sha256": "fdaebee6dfae772d105acd27ee6bb2d0849da2c7b0ee897d20a76f60c06eae69"
+   "sha256": "b3aac0b05bd9a109c882338b3f4dffe6a8c135bbc520b4ab66c54a6a5c9a4e0f"
   },
   {
    "path": "public/cd/index.html",
@@ -859,7 +859,7 @@
   {
    "path": "public/en/biography/index.html",
    "size": 7031,
-   "sha256": "b1ac06b9fdc330f2fadda67f411eee04cded1ef8a1d7388a0faffbff058a3484"
+   "sha256": "b35d93c3da6410cda66d910254e56d5fb3521be3797a0acc760b42ec4763e2e4"
   },
   {
    "path": "public/en/concerts/index.html",
