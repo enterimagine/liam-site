@@ -2,9 +2,9 @@
  "kind": "liam-public-release",
  "schemaVersion": 2,
  "productionEligible": true,
- "payloadId": "6f268a3d3b4e1e35e573771ac9638d29b0fb2c102bbe8d95a692c6c772175162",
- "sourceCommit": "07201ab0a61d5e8ec3df91ffe3b4394207ce8478",
- "createdAt": "2026-12-04T11:52:02.056Z",
+ "payloadId": "e112fdb602ee4d2464c4cfffb77bee9a28fdb95bf20f00e3432e4cc789f07302",
+ "sourceCommit": "64ac9f3044a72cff80841aca1296c6e796a3818b",
+ "createdAt": "2026-12-06T12:30:07.099Z",
  "files": [
   {
    "path": "api/host.json",
@@ -38,8 +38,8 @@
   },
   {
    "path": "public/agenda/index.html",
-   "size": 22185,
-   "sha256": "da6d2d7abe18d5bb6fd7f56d674b7de50229f761ccadc53116ba05dd009e12e2"
+   "size": 23403,
+   "sha256": "9738daf1e251b81b107161831020ea38f68ede8b48ab0413367ea15d1d24be7b"
   },
   {
    "path": "public/assets/beheer.js",
@@ -662,6 +662,26 @@
    "sha256": "923019d5b8f68a44115c967482131ad2ac506f9e2fae5669b3c55883eacf3522"
   },
   {
+   "path": "public/assets/img/venue-rhenen-400.webp",
+   "size": 13150,
+   "sha256": "ca641496b6d4c1be364663f975784ea849b81af0001f4d47db3e1e55200a71bf"
+  },
+  {
+   "path": "public/assets/img/venue-rhenen-800.webp",
+   "size": 46306,
+   "sha256": "6995fd3619a27640e4c7cecf5b0b5efa18e8a87d7917fc3768436cb93aa4d583"
+  },
+  {
+   "path": "public/assets/img/venue-rhenen-int-400.webp",
+   "size": 22308,
+   "sha256": "55a92be9827810e304abe7b2ff5f34c10a731a77e6f3b98128f15707c69da865"
+  },
+  {
+   "path": "public/assets/img/venue-rhenen-int-800.webp",
+   "size": 83472,
+   "sha256": "0d418f52b782afdabde6be05aa80e48513cf2b1d3df8c7d265dbb1c424769ab8"
+  },
+  {
    "path": "public/assets/img/venue-rumpt-400.webp",
    "size": 20614,
    "sha256": "3157042e5c6afad5f3284fe9c37268295ae3377f345aeb090b6959f8c19162ab"
@@ -863,8 +883,8 @@
   },
   {
    "path": "public/en/concerts/index.html",
-   "size": 22236,
-   "sha256": "b522dfe0fc30a92036bc5b88fb864ef77fcc96058c689a27dcf389ff999d527b"
+   "size": 23451,
+   "sha256": "1090773be3b2e7827b24746730b6a0634907fee8e1ddab1280fafa751db7af17"
   },
   {
    "path": "public/en/contact/index.html",
