@@ -2,9 +2,9 @@
  "kind": "liam-public-release",
  "schemaVersion": 2,
  "productionEligible": true,
- "payloadId": "e112fdb602ee4d2464c4cfffb77bee9a28fdb95bf20f00e3432e4cc789f07302",
- "sourceCommit": "64ac9f3044a72cff80841aca1296c6e796a3818b",
- "createdAt": "2026-12-06T12:30:07.099Z",
+ "payloadId": "0ef6ad5ce4c100ff2ff0e140134ac449415048b4cd3d219cdf84afedbb2e9566",
+ "sourceCommit": "c2b1cd6aa39745c75f2bd9edde42460d5708cfae",
+ "createdAt": "2026-12-07T17:02:34.803Z",
  "files": [
   {
    "path": "api/host.json",
@@ -38,8 +38,8 @@
   },
   {
    "path": "public/agenda/index.html",
-   "size": 23403,
-   "sha256": "9738daf1e251b81b107161831020ea38f68ede8b48ab0413367ea15d1d24be7b"
+   "size": 24731,
+   "sha256": "355cc5450da5f99e2946cbc1125bda53e7929b9ab759be629786526d114e9e50"
   },
   {
    "path": "public/assets/beheer.js",
@@ -532,6 +532,26 @@
    "sha256": "d5f439c1e475bc50d3666645e6c0c74afae6aaa7dc09b63b2d92b69a9b8d813a"
   },
   {
+   "path": "public/assets/img/venue-jisp-400.webp",
+   "size": 22072,
+   "sha256": "46fd1de6b893cfd4fd5ca30327d28f313abf5e9a89f8d8f8c13458cfa5eb892e"
+  },
+  {
+   "path": "public/assets/img/venue-jisp-800.webp",
+   "size": 83094,
+   "sha256": "9ee4f393e4a4f4c4ec612496bdfac78a811098b872e2b2514e8572090acda546"
+  },
+  {
+   "path": "public/assets/img/venue-jisp-int-400.webp",
+   "size": 11596,
+   "sha256": "faacea49ca269ef52fbf6a8de35a54345812d1f04ce83ab72684e79113fd0d96"
+  },
+  {
+   "path": "public/assets/img/venue-jisp-int-800.webp",
+   "size": 28434,
+   "sha256": "29b25e453a58d02e91752771e3ecb962ad4a2a9c01419aab3fef2dee45fffa9e"
+  },
+  {
    "path": "public/assets/img/venue-koekkoek-400.webp",
    "size": 19356,
    "sha256": "fde9d9bb44e5b8f4d3b57098c5eddaa904acff0c16f1b64a1324bf7fef77028d"
@@ -883,8 +903,8 @@
   },
   {
    "path": "public/en/concerts/index.html",
-   "size": 23451,
-   "sha256": "1090773be3b2e7827b24746730b6a0634907fee8e1ddab1280fafa751db7af17"
+   "size": 24776,
+   "sha256": "6383fbb22a9f0b3eebd249893372e93e62c0be02d1857e7d303bf12c5b6d5006"
   },
   {
    "path": "public/en/contact/index.html",
