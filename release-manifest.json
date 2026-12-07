@@ -2,9 +2,9 @@
  "kind": "liam-public-release",
  "schemaVersion": 2,
  "productionEligible": true,
- "payloadId": "0ef6ad5ce4c100ff2ff0e140134ac449415048b4cd3d219cdf84afedbb2e9566",
- "sourceCommit": "c2b1cd6aa39745c75f2bd9edde42460d5708cfae",
- "createdAt": "2026-12-07T17:02:34.803Z",
+ "payloadId": "321eec2fd0f8be19ddc94c5da99bf89ab9c4c9eee53d333bd6120b0f4ad5090c",
+ "sourceCommit": "1bcd5cf2266bf9f1e153d6d0fcd6490ff74b9387",
+ "createdAt": "2026-12-07T17:10:46.643Z",
  "files": [
   {
    "path": "api/host.json",
@@ -38,8 +38,8 @@
   },
   {
    "path": "public/agenda/index.html",
-   "size": 24731,
-   "sha256": "355cc5450da5f99e2946cbc1125bda53e7929b9ab759be629786526d114e9e50"
+   "size": 26738,
+   "sha256": "e17a9cdfe8e834bc9118ee2feb5785fb1c7d46232d336684aeec2c35eac5068d"
   },
   {
    "path": "public/assets/beheer.js",
@@ -903,8 +903,8 @@
   },
   {
    "path": "public/en/concerts/index.html",
-   "size": 24776,
-   "sha256": "6383fbb22a9f0b3eebd249893372e93e62c0be02d1857e7d303bf12c5b6d5006"
+   "size": 26781,
+   "sha256": "bb8fe39ee25f694752d5be4f6fe43e31fb5c05ef59dc9c16896ce2bbadbafd04"
   },
   {
    "path": "public/en/contact/index.html",
@@ -913,8 +913,8 @@
   },
   {
    "path": "public/en/index.html",
-   "size": 15570,
-   "sha256": "0aeaaefe2ab669afcfd89c3c6607c9a8d0adfc663fe8d8b34f492e9dbe9e0341"
+   "size": 15292,
+   "sha256": "9f05398d8ab8e47cb5622e7019937f39095328a872b60fe9f2c520f938674780"
   },
   {
    "path": "public/en/news/index.html",
@@ -948,8 +948,8 @@
   },
   {
    "path": "public/index.html",
-   "size": 15479,
-   "sha256": "4961462ee8b691fb803d914dfcff783b59258766bea7ec1ecf2cf3352883b1d9"
+   "size": 15202,
+   "sha256": "a676f21f2f1124eab8ebd9de5cc3cf171f942673758c8318d887fc3395931a76"
   },
   {
    "path": "public/nieuws/index.html",
