@@ -2,9 +2,9 @@
  "kind": "liam-public-release",
  "schemaVersion": 2,
  "productionEligible": true,
- "payloadId": "321eec2fd0f8be19ddc94c5da99bf89ab9c4c9eee53d333bd6120b0f4ad5090c",
- "sourceCommit": "1bcd5cf2266bf9f1e153d6d0fcd6490ff74b9387",
- "createdAt": "2026-12-07T17:10:46.643Z",
+ "payloadId": "b4681669c7350bc4b0c97ee041bb7b318cecabeae51dd52275c4d2e8654a2475",
+ "sourceCommit": "7365761f5bea90e91a6296410e837c68a8945330",
+ "createdAt": "2026-12-10T11:36:44.042Z",
  "files": [
   {
    "path": "api/host.json",
@@ -34,12 +34,12 @@
   {
    "path": "public/404.html",
    "size": 3730,
-   "sha256": "a1df19d193241cf69936ce8cca2dc444e8899b3480d11411156b134d2eb1c729"
+   "sha256": "78783c163df0f32b98770ae0639fa3b8b3f5ae0e44435bfb27c3979639454a6a"
   },
   {
    "path": "public/agenda/index.html",
-   "size": 26738,
-   "sha256": "e17a9cdfe8e834bc9118ee2feb5785fb1c7d46232d336684aeec2c35eac5068d"
+   "size": 26421,
+   "sha256": "c4ef5922f7628ef034df02f5b4b99ea16db0d67889a9e6c061ce6844cad4d340"
   },
   {
    "path": "public/assets/beheer.js",
@@ -130,6 +130,36 @@
    "path": "public/assets/img/news-11-maart-2026-711.webp",
    "size": 124706,
    "sha256": "5ecf3e39e34dbc757e7626538d19332ec09c3a4ede6f6257c5b5456fffc2507e"
+  },
+  {
+   "path": "public/assets/img/news-ambassade-2026-1-1200.webp",
+   "size": 75022,
+   "sha256": "08db22ec929c9728929c2bf1dbb51b8618b55ed8adfd077ba3db78b5f7f1caa8"
+  },
+  {
+   "path": "public/assets/img/news-ambassade-2026-1-600.webp",
+   "size": 33026,
+   "sha256": "02d4a2c84a44de323ce0cea8797ee252cc570f7ad4c157cd8ca57e1a7cfe0173"
+  },
+  {
+   "path": "public/assets/img/news-ambassade-2026-2-1200.webp",
+   "size": 215994,
+   "sha256": "86973ffff5f2a2b45ff2a9fb6bef2a36a61e2d57a23f7e00d32a24a0d9eddfd7"
+  },
+  {
+   "path": "public/assets/img/news-ambassade-2026-2-600.webp",
+   "size": 86026,
+   "sha256": "bb2f6217386c0a9d9d0b8ae3918560f204cef9847d85097f2c7041e5be77aa5e"
+  },
+  {
+   "path": "public/assets/img/news-ambassade-2026-3-1200.webp",
+   "size": 68112,
+   "sha256": "12c38f1d1ab23392bcf76a61b537542f9420b0cd0438eb3d63cca4f48896ceed"
+  },
+  {
+   "path": "public/assets/img/news-ambassade-2026-3-600.webp",
+   "size": 28668,
+   "sha256": "d203ae6705d0c487332fa831d7190176c565cc636121f851203decc2fbd2c929"
   },
   {
    "path": "public/assets/img/news-christina-2024-1600.webp",
@@ -868,73 +898,73 @@
   },
   {
    "path": "public/assets/styles.css",
-   "size": 18754,
-   "sha256": "9b47afd7dfde29701a8bf7a8b34d3e6a5342a2d4911acb329094ba19ad8f6f51"
+   "size": 19748,
+   "sha256": "c2fb79a776c576267b7815f54ca0e341c0e154cad4e0d633203350d4e1a006c6"
   },
   {
    "path": "public/beheer/index.html",
    "size": 1607,
-   "sha256": "4c225e5d0be5fe93eb594a4f465cca57131770912f01296a722b02dca3eab500"
+   "sha256": "a18dee6b5b3138b4e983cc6cdb016e19fb0f359a954d666f3a05925fa343c38d"
   },
   {
    "path": "public/bio/index.html",
    "size": 6961,
-   "sha256": "b3aac0b05bd9a109c882338b3f4dffe6a8c135bbc520b4ab66c54a6a5c9a4e0f"
+   "sha256": "86f8964b53b3f21737c7c21ec3adef25cfaa09ec20b3199c26cbdb54a52a6a3b"
   },
   {
    "path": "public/cd/index.html",
    "size": 7645,
-   "sha256": "e7e942414289946f164c8b7a8132d82b39d3155d6bce7f1c747146ac23edddfb"
+   "sha256": "c4e62e6b63123572a4389d1efd2bd8f33bfa20a9f6697ada9e0f4c3bb050d9c1"
   },
   {
    "path": "public/contact/index.html",
    "size": 5005,
-   "sha256": "e6066ace88241f5e3453453d68b765196ae61a8550740ee39bfea45a05e671b5"
+   "sha256": "97959c2ee4ae3d95cf719a74064044904b0c52d7716871b371afbb1b6204dc88"
   },
   {
    "path": "public/en/album/index.html",
    "size": 7732,
-   "sha256": "127b6ca86d011ed1a768847c3f38ab944eb9feb67d38fdfa488cf25ab773e6f5"
+   "sha256": "e7ead1a40198a03667cbb7298222602f5176e4383c7846d0f17c85cee1879d87"
   },
   {
    "path": "public/en/biography/index.html",
    "size": 7031,
-   "sha256": "b35d93c3da6410cda66d910254e56d5fb3521be3797a0acc760b42ec4763e2e4"
+   "sha256": "28c95763dd6a21b12e09c7f4813fb09cad70c7c1d0ad11fc47b295a711f7b91c"
   },
   {
    "path": "public/en/concerts/index.html",
-   "size": 26781,
-   "sha256": "bb8fe39ee25f694752d5be4f6fe43e31fb5c05ef59dc9c16896ce2bbadbafd04"
+   "size": 26464,
+   "sha256": "b6d80cee783be09cf6374bde833b53987fc2a50d3ca9fd15a7a2ded10db3a6c3"
   },
   {
    "path": "public/en/contact/index.html",
    "size": 5088,
-   "sha256": "364df8b8b8795ba7ce9b432d66eb204cd58f3dd369a1ca48fa0853e8b11c735c"
+   "sha256": "e60189da09dfa81ad56bf54f16a805b3f3e374e24b0c3dbc0ad5ab59d985f3a2"
   },
   {
    "path": "public/en/index.html",
-   "size": 15292,
-   "sha256": "9f05398d8ab8e47cb5622e7019937f39095328a872b60fe9f2c520f938674780"
+   "size": 15370,
+   "sha256": "5b572ea834753e116e5fce525fdff3e853e4b8e60fc4a1f7db158283d5f9d09d"
   },
   {
    "path": "public/en/news/index.html",
-   "size": 5980,
-   "sha256": "9b975003f57510aff7cac38baa8d8e7baeed0dd3f811b2709903bb258e9845f3"
+   "size": 7660,
+   "sha256": "4e4c4bbf1a39d21b0d8b9bc936c5ac8e9301f9b1c2c7b2012485fa4c1e72dec8"
   },
   {
    "path": "public/en/photos/index.html",
    "size": 14343,
-   "sha256": "b2cf3b356f0ebaadc8114a91d7be9186cb8fe81e6a07191e91233c2dcccaaf30"
+   "sha256": "d3ed5a1d6988819c916ecbedf246477af0b665c935b28c268d008da6af260f0a"
   },
   {
    "path": "public/en/privacy/index.html",
    "size": 6464,
-   "sha256": "4277b0735ee56e8999f5b3370c8c6c5c24eda0a3e61cc542f7a4bd3fae34ba45"
+   "sha256": "9195bfd8e90761b652b8a5cceaa780ea16f1b588d41d9560fda29167814ea094"
   },
   {
    "path": "public/en/videos/index.html",
    "size": 9842,
-   "sha256": "055efbee0c79dc0c11a74cb2063766f34d37d6ccfee0665de9c54888f947cb0f"
+   "sha256": "5fdf6a72d3cb889c816cd60771c29511c046199d7d2013b3ba20af10f2ff15ba"
   },
   {
    "path": "public/favicon.svg",
@@ -944,22 +974,22 @@
   {
    "path": "public/fotos/index.html",
    "size": 14395,
-   "sha256": "9be2691b15b7369db845e0d5b4cfa149b813bacf6951c6b08ff5fc54f94d79bd"
+   "sha256": "1ad4b9ba643d9519250b9dd920c69b4c378ccf2ebba87a80f7239e05f90469bf"
   },
   {
    "path": "public/index.html",
-   "size": 15202,
-   "sha256": "a676f21f2f1124eab8ebd9de5cc3cf171f942673758c8318d887fc3395931a76"
+   "size": 15280,
+   "sha256": "4752e55f2b4708be49b272f19527f75b221e008362a01d2063ff228ad0dbf622"
   },
   {
    "path": "public/nieuws/index.html",
-   "size": 5872,
-   "sha256": "8f448c7be5b3a9b86d2747dbf0fc04e33499ce8120bd0f2c7699ae0262f8ab62"
+   "size": 7572,
+   "sha256": "f9cef60663db76bb43c6db925b957e36c946261d4bbcd87f4c1fb656e87f3361"
   },
   {
    "path": "public/privacy/index.html",
    "size": 6621,
-   "sha256": "94742370069bd5f52c080818239191060e26dbce561d7d06695d6d99beeaa341"
+   "sha256": "f28eb59986fc1deb671e5de9aaf53a8cec628cd3dbe1196cb23b4fdfc651a0e2"
   },
   {
    "path": "public/robots.txt",
@@ -979,7 +1009,7 @@
   {
    "path": "public/video/index.html",
    "size": 9805,
-   "sha256": "b4e5cd1c99508f4cbfa80b0b826d71b0a2563b755cafaabc57eb8f54003c6291"
+   "sha256": "7aa101faa3918c088b9e4e5e98acf4d3e57f36c30353ac276eaeedf9afd5add4"
   }
  ]
 }

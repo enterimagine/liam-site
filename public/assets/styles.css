@@ -132,6 +132,16 @@ p{margin:0 0 1.1em;color:var(--muted)}
 .gallery figcaption{font-size:.72rem;color:var(--muted);padding:8px 12px}
 
 /* News */
+.news-article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:26px 40px;align-items:start;border-bottom:1px solid var(--line);padding-bottom:48px;margin-bottom:8px}
+.news-article-text .year{display:block;color:var(--gold);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase}
+.news-article-text h2{font-family:var(--serif);font-weight:500;font-size:2rem;line-height:1.2;margin:.4em 0 .6em}
+.news-article-text p{line-height:1.7;margin:0}
+.news-article figure{margin:0}
+.news-article img{width:100%;height:auto;display:block}
+.news-article-lead{grid-column:2;grid-row:1 / span 2}
+.news-article-photos{display:grid;grid-template-columns:1fr 2.22fr;gap:12px;align-items:start;margin-top:4px}
+.news-article-photos figure:first-child img{aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+.news-article-photos figure:last-child img{aspect-ratio:16/9;object-fit:contain}
 .news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;align-items:start}
 .news-card{margin:0;background:var(--surface);border:1px solid var(--line)}
 .news-card figcaption{padding:18px 20px}
@@ -212,6 +222,7 @@ p{margin:0 0 1.1em;color:var(--muted)}
   .concert .thumb{grid-column:3;grid-row:1;width:72px}
   .concerts.tiles{grid-template-columns:1fr}
   .video-grid,.news-grid{grid-template-columns:1fr}
+  .news-article{grid-template-columns:1fr}.news-article-lead{grid-column:auto;grid-row:auto}
   .contact-card{grid-template-columns:1fr;padding:28px}
   .site-footer{grid-template-columns:1fr}
   .section{padding:70px 5vw}
