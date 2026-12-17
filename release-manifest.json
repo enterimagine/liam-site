@@ -2,9 +2,9 @@
  "kind": "liam-public-release",
  "schemaVersion": 2,
  "productionEligible": true,
- "payloadId": "b4681669c7350bc4b0c97ee041bb7b318cecabeae51dd52275c4d2e8654a2475",
- "sourceCommit": "7365761f5bea90e91a6296410e837c68a8945330",
- "createdAt": "2026-12-10T11:36:44.042Z",
+ "payloadId": "038246e61f5e03687a52bceebd70bc5f671cb94e20739611d15976a5c655b17b",
+ "sourceCommit": "32943bb5a5f79a211d9a097f4e436b8c00559a4d",
+ "createdAt": "2026-12-17T17:42:21.492Z",
  "files": [
   {
    "path": "api/host.json",
@@ -38,8 +38,8 @@
   },
   {
    "path": "public/agenda/index.html",
-   "size": 26421,
-   "sha256": "c4ef5922f7628ef034df02f5b4b99ea16db0d67889a9e6c061ce6844cad4d340"
+   "size": 25580,
+   "sha256": "0e0df8bb86b1aadea32108f7ee9facf0094fb846064df305c7758e2123b89a33"
   },
   {
    "path": "public/assets/beheer.js",
@@ -782,6 +782,16 @@
    "sha256": "d0927c7edd5618aa883d7e23aefe2db228f3792bbbc76d996706e6ea181ccae8"
   },
   {
+   "path": "public/assets/img/venue-warnsveld-own-400.webp",
+   "size": 16570,
+   "sha256": "a673caaec84a928c050c2d86503a5f4202573da67d454140d665c4dc83f41ac4"
+  },
+  {
+   "path": "public/assets/img/venue-warnsveld-own-800.webp",
+   "size": 40834,
+   "sha256": "196e11376130675d5bf0d676f6acf01870c5361308e13326060a72905cf10296"
+  },
+  {
    "path": "public/assets/img/venue-wilhelminaoord-400.webp",
    "size": 25370,
    "sha256": "222380ff2f4255f18a886f40f2019000513fa854f7012fe21ce03cd0a909982f"
@@ -933,8 +943,8 @@
   },
   {
    "path": "public/en/concerts/index.html",
-   "size": 26464,
-   "sha256": "b6d80cee783be09cf6374bde833b53987fc2a50d3ca9fd15a7a2ded10db3a6c3"
+   "size": 25623,
+   "sha256": "16b016436e39cd28093c174bfb0e2157f27ebaf0acf35abc76e2bb1e249d7b64"
   },
   {
    "path": "public/en/contact/index.html",
@@ -943,8 +953,8 @@
   },
   {
    "path": "public/en/index.html",
-   "size": 15370,
-   "sha256": "5b572ea834753e116e5fce525fdff3e853e4b8e60fc4a1f7db158283d5f9d09d"
+   "size": 15188,
+   "sha256": "96642e0f043e21d383161c42998c587aea0b10f56b9ca369b396e21304b828a7"
   },
   {
    "path": "public/en/news/index.html",
@@ -978,8 +988,8 @@
   },
   {
    "path": "public/index.html",
-   "size": 15280,
-   "sha256": "4752e55f2b4708be49b272f19527f75b221e008362a01d2063ff228ad0dbf622"
+   "size": 15102,
+   "sha256": "6dd7821864123494103541ad4c136de87de98c6fc6a06dc71efe0d00b1db418c"
   },
   {
    "path": "public/nieuws/index.html",
